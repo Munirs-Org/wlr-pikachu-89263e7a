@@ -42,20 +42,19 @@ export default function ShippingReturnsFaq() {
       id="faq"
       data-analytics-section="faq"
       aria-labelledby="shipping-returns-faq-heading"
-      className="scroll-mt-24 bg-[#f1ebdd] py-[clamp(64px,9vw,104px)]"
+      className="scroll-mt-24 bg-[#f1ebdd] pt-[clamp(64px,9vw,104px)] pb-[clamp(64px,9vw,104px)]"
+      style={{ paddingBottom: "clamp(64px, 9vw, 104px)" }}
     >
       <div className="mx-auto w-full max-w-[1200px] px-6 md:px-8">
         <div className="grid grid-cols-1 items-start gap-8 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-14">
-          <div className="w-full max-w-[440px] rounded-[14px] border border-[#e3dccb] bg-[#fffdf7] p-3">
-            <div className="flex aspect-[4/5] w-full items-end justify-center overflow-hidden rounded-[8px] bg-[#faf6ee]">
-              <img
-                src="/assets/images/01-brand-person.webp"
-                alt="Retro handheld game console with an electric-yellow shell, photographed as a collectible piece"
-                className="h-[88%] w-auto max-w-full object-contain"
-                loading="eager"
-                decoding="sync"
-              />
-            </div>
+          <div className="w-full max-w-[440px] self-stretch rounded-[14px] border border-[#e3dccb] bg-[#fffdf7] p-3">
+            <img
+              src="/assets/images/01-brand-person.webp"
+              alt="Retro handheld game console with an electric-yellow shell, photographed as a collectible piece"
+              className="block aspect-[4/5] h-full w-full rounded-[8px] object-cover object-center"
+              loading="eager"
+              decoding="sync"
+            />
           </div>
 
           <div className="min-w-0">

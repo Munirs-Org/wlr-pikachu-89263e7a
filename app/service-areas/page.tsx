@@ -14,6 +14,12 @@ export const metadata: Metadata = {
 export default function ServiceAreasPage() {
   return (
     <div className="bg-[var(--color-background)] text-[var(--color-foreground)]">
+      <style>{`
+        @media (max-width: 639px) {
+          header a[href="/shop"] { display: none !important; }
+        }
+        footer [class~="text-[#7a7874]"] { color: #5a554a !important; }
+      `}</style>
       <ServiceAreasHero />
       <ListingData postTypeSlug="service-areas"><ServiceAreasDeliveryRegions /></ListingData>
       <ServiceAreasRegionalDeliveryDetails />

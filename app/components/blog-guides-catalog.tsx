@@ -35,12 +35,12 @@ export default function BlogGuidesCatalog() {
         {items.length > 0 ? (
           <ListingItems
             listing={listing}
-            className="grid grid-cols-1 gap-4 md:grid-cols-12 md:gap-6"
+            className="grid grid-cols-1 gap-4 lg:grid-cols-12 lg:gap-6"
           >
             {lead ? (
               <ListingCard
                 item={lead}
-                className="group relative col-span-1 flex flex-col overflow-hidden rounded-[14px] border border-[#e3dccb] bg-[#fffdf7] transition duration-200 hover:-translate-y-0.5 hover:border-[#866a00] focus-within:border-[#866a00] focus-within:ring-2 focus-within:ring-[#22201c] focus-within:ring-offset-2 motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:col-span-7"
+                className="group relative col-span-1 flex flex-col overflow-hidden rounded-[14px] border border-[#e3dccb] bg-[#fffdf7] transition duration-200 hover:-translate-y-0.5 hover:border-[#866a00] focus-within:border-[#866a00] focus-within:ring-2 focus-within:ring-[#22201c] focus-within:ring-offset-2 motion-reduce:transition-none motion-reduce:hover:translate-y-0 lg:col-span-7"
               >
                 <div className="relative">
                   <div className="aspect-[4/3] w-full overflow-hidden rounded-t-[14px] bg-[#f1ebdd]">
@@ -62,7 +62,7 @@ export default function BlogGuidesCatalog() {
                     className="text-[clamp(1.25rem,2vw,1.75rem)] font-semibold leading-[1.15] text-[#22201c]"
                   />
                   {lead.excerpt ? (
-                    <p className="mt-3 line-clamp-2 max-w-[48ch] text-base leading-[1.6] text-[#22201c]/80">
+                    <p className="mt-3 max-w-[48ch] text-base leading-[1.6] text-[#22201c]/80">
                       {lead.excerpt}
                     </p>
                   ) : null}
@@ -74,7 +74,7 @@ export default function BlogGuidesCatalog() {
             ) : null}
 
             {rest.length > 0 ? (
-              <div className="col-span-1 grid gap-4 md:col-span-5 md:gap-6">
+              <div className="col-span-1 grid gap-4 lg:col-span-5 lg:gap-6">
                 {rest.map((item) => (
                   <ListingCard
                     key={item.url ?? item.title}
@@ -98,7 +98,7 @@ export default function BlogGuidesCatalog() {
                         className="text-[1.25rem] font-semibold leading-[1.15] text-[#faf6ee]"
                       />
                       {item.excerpt ? (
-                        <p className="line-clamp-2 text-[0.875rem] leading-[1.5] text-[#faf6ee]/80">
+                        <p className="text-[0.875rem] leading-[1.5] text-[#faf6ee]/80">
                           {item.excerpt}
                         </p>
                       ) : null}

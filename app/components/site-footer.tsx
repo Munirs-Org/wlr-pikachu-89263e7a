@@ -133,7 +133,7 @@ export default function SiteFooter() {
 
             {serviceAreas.length > 0 ? (
               <div className="mt-8">
-                <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[var(--color-foreground,#22201c)]/60">
+                <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#6c675b]">
                   <Globe aria-hidden="true" className="h-4 w-4 shrink-0" />
                   Service areas
                 </p>

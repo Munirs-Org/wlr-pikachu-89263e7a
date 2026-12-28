@@ -105,7 +105,7 @@ export default function SiteHeader({
     "whitespace-nowrap rounded-md px-1 py-2 text-[15px] font-medium leading-none text-[var(--foreground)] transition-colors hover:text-[var(--foreground)]/65 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)]";
 
   const ctaClass =
-    "inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-[var(--radius-button,var(--radius-md,0.5rem))] bg-[var(--primary)] px-5 py-3 text-sm font-semibold leading-none text-[var(--primary-foreground)] transition-colors hover:bg-[var(--primary)]/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--foreground)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)]";
+    "inline-flex min-h-[48px] shrink-0 items-center justify-center whitespace-nowrap rounded-[var(--radius-button,var(--radius-md,0.5rem))] bg-[var(--primary)] px-3 py-2 text-sm font-semibold leading-none text-[var(--primary-foreground)] transition-colors hover:bg-[var(--primary)]/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--foreground)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)] sm:px-5 sm:py-3";
 
   return (
     <header
@@ -113,18 +113,18 @@ export default function SiteHeader({
       data-variant={variant}
       className={`sticky top-0 z-50 isolate w-full border-b border-[var(--border)] bg-[var(--background)] [transform:translateZ(0)] ${className}`}
     >
-      <div className="mx-auto flex h-20 w-full max-w-[1280px] items-center justify-between gap-4 px-5 sm:px-8">
+      <div className="mx-auto flex h-20 w-full max-w-[1280px] items-center justify-between gap-2 px-5 sm:gap-4 sm:px-8">
         <Link
           href="/"
           data-track-label="logo"
-          className="flex shrink-0 items-center rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)]"
+          className="flex min-w-0 shrink items-center rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--background)]"
         >
           <img
             src={logoSrc}
             alt={siteName}
             loading="eager"
             decoding="sync"
-            className="h-11 w-auto max-w-[240px] object-contain sm:h-14 sm:max-w-[320px]"
+            className="h-11 w-auto max-w-[150px] object-contain sm:h-14 sm:max-w-[320px]"
           />
           <span className="sr-only">{siteName}</span>
         </Link>

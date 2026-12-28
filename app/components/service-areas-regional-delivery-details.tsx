@@ -52,12 +52,12 @@ export default function ServiceAreasRegionalDeliveryDetails() {
       id="regional-delivery-details"
       data-analytics-section="regional-delivery-details"
       aria-labelledby="regional-delivery-details-heading"
-      className="relative w-full overflow-hidden bg-[#faf6ee] pt-14 pb-0 md:pt-20"
+      className="relative w-full bg-[#faf6ee] pt-14 pb-0 md:pt-20"
     >
       <div className="mx-auto w-full max-w-[1200px] px-6 md:px-8">
-        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-14">
+        <div className="grid grid-cols-1 items-stretch gap-8 md:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] md:gap-14">
           {/* Left: bolt photo window with the cutout console figure overlapping its lower-left edge */}
-          <div className="relative h-[420px] min-w-0 lg:h-[620px]">
+          <div className="relative h-[420px] min-w-0 md:h-auto md:min-h-[620px]">
             <div className="brand-window absolute top-0 left-6 z-[1] h-[346px] w-[280px] lg:left-[60px] lg:h-[520px] lg:w-[420px]">
               <img
                 src="/wlr-placeholder.svg"
@@ -134,8 +134,14 @@ export default function ServiceAreasRegionalDeliveryDetails() {
                 </svg>
               </span>
               <p className="text-[0.9375rem] leading-[1.5] text-[#22201c]">
-                Questions about delivery? Send us a note through the contact form and our team will
-                point you to the right region.
+                Questions about delivery? Email{" "}
+                <a
+                  href="mailto:support@pikachu.example"
+                  className="font-semibold text-[#22201c] underline decoration-[#866a00] decoration-2 underline-offset-2 transition-[text-decoration-thickness] duration-200 hover:decoration-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#22201c] motion-reduce:transition-none"
+                >
+                  support@pikachu.example
+                </a>
+                .
               </p>
             </div>
 
