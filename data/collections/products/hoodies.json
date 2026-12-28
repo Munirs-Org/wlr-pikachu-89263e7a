@@ -1,0 +1,249 @@
+{
+  "id": "c626698b-9e65-450e-8de1-1db037468807",
+  "title": "Hoodies",
+  "slug": "hoodies",
+  "primaryKeyword": "hoodies",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Questions About Hoodies?",
+      "buttonLink": "/contact?service=Hoodies",
+      "buttonText": "Contact Us",
+      "description": "Reach out to our team for help choosing a hoodie or pairing it with other Pokémon merchandise."
+    },
+    "faqs": [
+      {
+        "answer": "Our shop features Pikachu-themed hoodies as part of a wider Pokémon merchandise range that includes plush toys, collectible figures, trading cards, apparel, and accessories.",
+        "question": "What hoodies does Pikachu offer?"
+      },
+      {
+        "answer": "Yes. Hoodies work well with our bags, accessories, plush toys, and figures, so you can build a coordinated fan look or a gift set.",
+        "question": "Can I pair hoodies with other Pokémon merchandise?"
+      },
+      {
+        "answer": "Visit the product page in our shop for details, or reach out through our contact page and our team will be happy to help.",
+        "question": "Where can I learn more about a specific hoodie?"
+      },
+      {
+        "answer": "Yes, Pikachu serves Pokémon fans across the United States. Browse the shop to see the current hoodies and merchandise range.",
+        "question": "Do you serve customers in the United States?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Hoodies",
+      "ctaText": "Contact Us",
+      "headline": "Hoodies",
+      "subheadline": "Cozy Pikachu hoodies for Pokémon fans across the United States. Wear your fandom with comfortable everyday style."
+    },
+    "slots": {},
+    "excerpt": "Hoodies from Pikachu bring Pikachu and Pokémon style to your everyday wardrobe. They are part of our wider range of Pokémon merchandise, which also includes plu",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Collection",
+          "stepNumber": 1,
+          "description": "Explore hoodies and other Pokémon merchandise in our online shop."
+        },
+        {
+          "title": "Pick Your Style",
+          "stepNumber": 2,
+          "description": "Choose the hoodie that fits your fandom and everyday look."
+        },
+        {
+          "title": "Add to Cart",
+          "stepNumber": 3,
+          "description": "Place your selected hoodie in your cart and check out when ready."
+        },
+        {
+          "title": "Reach Out Anytime",
+          "stepNumber": 4,
+          "description": "Have a question? Contact our team for help with your order."
+        }
+      ],
+      "headline": "How Shopping Hoodies Works"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Pikachu Fan Apparel",
+        "description": "Hoodies that celebrate Pikachu and the wider Pokémon world in everyday style."
+      },
+      {
+        "title": "Cozy Everyday Wear",
+        "description": "Comfortable hoodies made for lounging, errands, and casual fan outings."
+      },
+      {
+        "title": "Pairs With Merch",
+        "description": "Match your hoodie with bags, plush toys, figures, and trading cards."
+      },
+      {
+        "title": "Gift-Ready Fandom",
+        "description": "A fun choice for birthdays and holidays for Pokémon fans of all ages."
+      },
+      {
+        "title": "One-Stop Pokémon Shop",
+        "description": "Find hoodies alongside plush toys, collectibles, apparel, and accessories in one place."
+      },
+      {
+        "title": "Fan-Focused Support",
+        "description": "Questions about our hoodies? Reach out and our team will help."
+      }
+    ],
+    "overview": [
+      "Hoodies at Pikachu are a cozy way for Pokémon fans to wear their fandom every day. This page introduces our hoodie range and shows how it fits into the wider Pokémon merchandise collection.",
+      "It is built for fans across the United States who want comfortable apparel that pairs with plush toys, figures, cards, and accessories. Browse the collection, then reach out if you need help choosing."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Pikachu-themed hoodies for everyday fan style",
+          "Comfortable pieces for lounging, errands, and outings",
+          "Easy to pair with tees, bags, and accessories",
+          "A fun gift for Pokémon fans of all ages",
+          "Part of our wider Pokémon apparel and merch range"
+        ],
+        "eyebrow": "Explore the Collection",
+        "heading": "Explore Hoodies",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Hoodies are a cozy way to show off your love for Pikachu and the Pokémon world. Our apparel range is designed for fans who want comfortable everyday pieces that pair easily with the rest of their collection."
+        ]
+      },
+      {
+        "id": "style",
+        "bullets": [
+          "Layer over your favorite Pokémon tee",
+          "Match with bags and accessories from the shop",
+          "Great for conventions, hangouts, and casual weekends",
+          "Show your love for Pikachu and friends",
+          "Mix and match with plush toys and figures"
+        ],
+        "eyebrow": "Style and Wear",
+        "heading": "Wear Your Fandom Daily",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "A hoodie is an easy layer for casual days, fan events, and hangouts with friends. Style it with your favorite Pokémon tee, then finish the look with a bag or accessory from our shop."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Curated Pokémon merchandise in one online store",
+          "Hoodies alongside plush toys, figures, and cards",
+          "Easy browsing across our full [shop](/shop)",
+          "Friendly help through our [contact page](/contact)",
+          "Serving Pokémon fans across the United States"
+        ],
+        "eyebrow": "Why Pikachu",
+        "heading": "Why Shop Hoodies With Us",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Pikachu brings Pokémon merchandise together in one online store, so you can find hoodies alongside plush toys, collectible figures, trading cards, and accessories. Our team is here to help you choose with confidence."
+        ]
+      },
+      {
+        "id": "pairing",
+        "bullets": [
+          "Add a Pikachu plush to your collection",
+          "Browse [bags](/products/bags) and accessories to match",
+          "Pick up trading cards and collectible figures",
+          "Build a gift set for a fellow Pokémon fan",
+          "Explore the full [shop](/shop) for more finds"
+        ],
+        "eyebrow": "Complete the Look",
+        "heading": "Pair Hoodies With More Merch",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Build a complete fan look by pairing your hoodie with bags, accessories, and collectibles from our store. Whether you are shopping for yourself or a fellow fan, our range makes it easy to put together a thoughtful set."
+        ]
+      }
+    ],
+    "description": "Hoodies from Pikachu bring Pikachu and Pokémon style to your everyday wardrobe. They are part of our wider range of Pokémon merchandise, which also includes plush toys, collectible figures, trading cards, apparel, and accessories. Pair a hoodie with bags or collectibles to complete your fan look.",
+    "ownerProduct": null,
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Hoodies",
+    "firstH2": "Explore Hoodies",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/products/hoodies",
+        "name": "Hoodies",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Shop hoodies at Pikachu for Pokémon fans across the United States. Explore cozy Pikachu apparel, collectible styles, and great everyday comfort.",
+        "serviceType": "hoodies"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What hoodies does Pikachu offer?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our shop features Pikachu-themed hoodies as part of a wider Pokémon merchandise range that includes plush toys, collectible figures, trading cards, apparel, and accessories.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I pair hoodies with other Pokémon merchandise?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Hoodies work well with our bags, accessories, plush toys, and figures, so you can build a coordinated fan look or a gift set.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Where can I learn more about a specific hoodie?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Visit the product page in our shop for details, or reach out through our contact page and our team will be happy to help.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve customers in the United States?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes, Pikachu serves Pokémon fans across the United States. Browse the shop to see the current hoodies and merchandise range.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Shop hoodies at Pikachu for Pokémon fans across the United States. Explore cozy Pikachu apparel, collectible styles, and great everyday comfort."
+      }
+    ],
+    "metaTitle": "Hoodies: What We Do and How It Works | Pikachu",
+    "keywordDensity": 3.34,
+    "primaryKeyword": "hoodies",
+    "metaDescription": "Shop hoodies at Pikachu for Pokémon fans across the United States. Explore cozy Pikachu apparel, collectible styles, and great everyday comfort.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T18:41:04.644Z"
+}

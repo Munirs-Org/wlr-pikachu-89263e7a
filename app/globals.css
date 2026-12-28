@@ -1,0 +1,252 @@
+@import "tailwindcss";
+@import "../styles/wlr-tokens.css";
+
+/* DESIGN-TRANS-1 semantic tokens from DESIGN.md */
+:root {
+  --background: #faf6ee;
+  --foreground: #22201c;
+  --primary: #866a00;
+  --primary-foreground: #ffffff;
+  --surface: #fffdf7;
+  --surface-alt: #f1ebdd;
+  --card: #fffdf7;
+  --card-foreground: #22201c;
+  --muted: #eceae3;
+  --muted-foreground: #6c675b;
+  --border: #e3dccb;
+  --accent: #866a00;
+  --accent-foreground: #ffffff;
+  --accent-contrast: #ffffff;
+  --radius-sm: 12px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xs: 12px;
+  --radius-xl: 14px;
+  --radius-2xl: 14px;
+  --radius-3xl: 14px;
+  --radius-button: 8px;
+  --neutral-dark: #22201c;
+  --neutral-dark-foreground: #ffffff;
+  --dark: #22201c;
+  --ink: #22201c;
+  --ground: #faf6ee;
+  --color-background: #faf6ee;
+  --color-foreground: #22201c;
+  --color-primary: #866a00;
+  --color-primary-foreground: #ffffff;
+  --color-surface: #fffdf7;
+  --color-surface-alt: #f1ebdd;
+  --color-card: #fffdf7;
+  --color-card-foreground: #22201c;
+  --color-muted: #eceae3;
+  --color-muted-foreground: #6c675b;
+  --color-border: #e3dccb;
+  --color-accent: #866a00;
+  --color-accent-foreground: #ffffff;
+  --color-accent-contrast: #ffffff;
+  --color-neutral-dark: #22201c;
+  --color-neutral-dark-foreground: #ffffff;
+  --color-dark: #22201c;
+  --color-ink: #22201c;
+  --color-ground: #faf6ee;
+}
+
+@theme inline {
+  --font-display: var(--font-bricolage_grotesque);
+  --font-sans: var(--font-dm_sans);
+}
+
+body {
+  font-family: var(--font-dm_sans), sans-serif;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-bricolage_grotesque), sans-serif;
+}
+
+@keyframes wlr-marquee {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+.animate-wlr-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: wlr-marquee 26s linear infinite;
+}
+.animate-wlr-marquee:hover {
+  animation-play-state: paused;
+}
+
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 5.5rem; }
+
+/* DESIGN-TRANS-1 subtle atmospheric surface textures (token-derived, zero external assets) */
+.wlr-bg-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--border) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--border) 55%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.wlr-bg-dots {
+  background-image: radial-gradient(color-mix(in srgb, var(--border) 75%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.wlr-bg-studio-glow {
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% 0%, color-mix(in srgb, var(--primary) 16%, transparent), transparent 72%),
+    linear-gradient(to bottom, color-mix(in srgb, var(--foreground) 4%, transparent), transparent 40%);
+}
+.wlr-bg-diagonal {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 22px,
+    color-mix(in srgb, var(--border) 38%, transparent) 22px,
+    color-mix(in srgb, var(--border) 38%, transparent) 23px
+  );
+}
+.wlr-bg-editorial-rules {
+  background-image: linear-gradient(to right, color-mix(in srgb, var(--border) 48%, transparent) 1px, transparent 1px);
+  background-size: 25% 100%;
+}
+/* SURFACE-TEX-1: textures are hero-only; never stack them into header-to-footer stripes */
+:is(header, footer, nav)[class*="wlr-bg-"],
+section ~ section[class*="wlr-bg-"]:not(.wlr-tex) {
+  background-image: none;
+}
+
+/* DESIGN-UNIQ-1 section surfaces + seams (token-derived, zero assets) */
+.wlr-surface-tint, .wlr-from-tint { --wlr-tint: linear-gradient(color-mix(in srgb, var(--primary) 6%, transparent), color-mix(in srgb, var(--primary) 6%, transparent)); }
+.wlr-surface-tint { background-image: var(--wlr-tint); }
+.wlr-surface-glow {
+  background-image:
+    radial-gradient(ellipse 55% 70% at 100% 0%, color-mix(in srgb, var(--primary) 13%, transparent), transparent 70%),
+    radial-gradient(ellipse 45% 50% at 0% 40%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%);
+}
+@layer base {
+  :is(.wlr-edge-fade, .wlr-edge-curve, .wlr-edge-angle, .wlr-edge-wave) { position: relative; isolation: isolate; }
+}
+:is(.wlr-edge-fade, .wlr-edge-curve, .wlr-edge-angle, .wlr-edge-wave)::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: clamp(24px, 4vw, 56px);
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--wlr-from, var(--background));
+}
+.wlr-from-tint::before { background-image: var(--wlr-tint); }
+.wlr-from-bg { --wlr-from: var(--background); }
+.wlr-from-surface { --wlr-from: var(--surface); }
+.wlr-from-surface-alt { --wlr-from: var(--surface-alt); }
+.wlr-edge-fade::before { -webkit-mask-image: linear-gradient(to bottom, #000, transparent); mask-image: linear-gradient(to bottom, #000, transparent); }
+.wlr-edge-curve::before { clip-path: ellipse(64% 100% at 50% 0%); }
+.wlr-edge-angle::before { clip-path: polygon(0 0, 100% 0, 0 100%); }
+.wlr-edge-wave::before {
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 56' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1440V24C1200 60 960 60 720 28S240 -8 0 28Z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 56' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1440V24C1200 60 960 60 720 28S240 -8 0 28Z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
+}
+
+/* picture height limit below the opening */
+main section:not(:has(h1)) :is(img[class*="aspect-"], img.h-auto, [class*="aspect-"]:has(> img), [data-a53-slot]:not(.h-full)):not(.brand-window, .cutout-stage, .brand-window *, .cutout-stage *, [src*="brand-person"]) {
+  max-height: 70svh;
+}
+main section:not(:has(h1)) img:is([class*="aspect-"], .h-auto):not(.object-contain, .brand-window *, .cutout-stage *, [src*="brand-person"]) {
+  object-fit: cover;
+}
+
+/* DESIGN-CRAFT-1 brand parts: this site's own shape and cut-out figure */
+@layer components {
+  .brand-shape { display: block; background-color: currentColor; }
+  .shape-text { display: flex; align-items: center; justify-content: center; }
+}
+.brand-shape, .brand-window { clip-path: polygon(86% 0%, 70% 31%, 100% 31%, 37% 100%, 44% 74%, 23% 74%, 28% 59%, 0% 59%, 27% 0%); }
+.brand-window { overflow: hidden; }
+.brand-window > img { width: 100%; height: 100%; object-fit: cover; }
+.shape-text { position: absolute; left: 29%; top: 1%; width: 40%; height: 62%; }
+.cutout-stage { position: relative; isolation: isolate; overflow: visible !important; }
+.cutout-stage > * { position: absolute !important; max-width: none; }
+.cutout-stage > .stage-photo { object-fit: cover; z-index: 1; }
+.cutout-stage > .stage-shape { z-index: 2; }
+.cutout-stage > img[src*="brand-person"] { bottom: 0 !important; top: auto !important; width: auto !important; z-index: 3; }
+section:has(img[src*="brand-person"]) { padding-bottom: 0 !important; }
+*:has(> img[src*="brand-person"]) { align-self: end; margin-bottom: 0 !important; }
+
+
+/* DESIGN-QUAL-1 (a52a5ea6 orphan card): .wlr-balanced-grid balances desktop rows by item count — 5 → 3 + 2 wider,
+   4 → 2 + 2, 7 → 3 + 2 + 2, 8 → 3 + 3 + 2 wider. Pure CSS (:has + nth-child), so the builder only adds one class. */
+@media (min-width: 1024px) {
+  .wlr-balanced-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .wlr-balanced-grid > * { grid-column: span 2; }
+  .wlr-balanced-grid:has(> :last-child:nth-child(3n + 2)) > :nth-last-child(-n + 2) { grid-column: span 3; }
+  .wlr-balanced-grid:has(> :last-child:nth-child(3n + 4)) > :nth-last-child(-n + 4) { grid-column: span 3; }
+  .wlr-balanced-grid > :only-child { grid-column: 1 / -1; }
+}
+
+/* DESIGN-QUAL-1 deterministic finishers: custom select, scrollbars, focus, selection (token-derived) */
+html {
+  scrollbar-color: color-mix(in srgb, var(--foreground) 28%, transparent) var(--background);
+  scrollbar-width: thin;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--background); }
+::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--foreground) 28%, transparent);
+  border: 2px solid var(--background);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover { background-color: color-mix(in srgb, var(--foreground) 45%, transparent); }
+::-webkit-scrollbar-corner { background: var(--background); }
+select:not([multiple]):not([size]) {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 1.15rem) 52%, calc(100% - 0.8rem) 52%;
+  background-size: 0.35rem 0.35rem, 0.35rem 0.35rem;
+  background-repeat: no-repeat;
+  padding-inline-end: 2.25rem;
+  cursor: pointer;
+}
+select::-ms-expand { display: none; }
+select option, select optgroup { background-color: var(--background); color: var(--foreground); }
+html, body { overflow-x: clip; }
+/* Footer columns never crush below their content (live de8ca94a: link columns squeezed to 43px, words split
+   mid-word, beside one long unwrapped service-area line). Unlayered so it beats generated min-w-0 utilities. */
+footer :is(div, nav, section, ul, ol, li, h2, h3, h4, h5, h6, p) { min-width: min-content; }
+footer :is(nav, ul, ol) a { white-space: nowrap; }
+@layer base {
+  /* The page paints its own canvas: sections without a fill sit on the brand background, not the browser default. */
+  body { background-color: var(--background); color: var(--foreground); }
+  h1, h2, h3, h4 { text-wrap: balance; overflow-wrap: break-word; }
+  p, li, dd, blockquote, figcaption { text-wrap: pretty; overflow-wrap: break-word; }
+  @media (pointer: coarse) {
+    button, [role="button"], select, input:not([type="checkbox"]):not([type="radio"]):not([type="range"]) { min-height: 44px; }
+  }
+  select {
+    font: inherit;
+    color: var(--foreground);
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md, 0.5rem);
+    min-height: 2.75rem;
+    padding-block: 0.5rem;
+    padding-inline-start: 0.875rem;
+  }
+  select:disabled { opacity: 0.6; cursor: not-allowed; }
+  input[type="checkbox"], input[type="radio"], input[type="range"], progress { accent-color: var(--primary); }
+  :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+  ::selection { background-color: color-mix(in srgb, var(--primary) 32%, transparent); }
+}
+
+/* DESIGN-UNIQ-1 entrance motion (hidden state is applied by /wlr-motion.js only) */
+@media (prefers-reduced-motion: no-preference) {
+  .wlr-rv-t { transition: opacity 620ms cubic-bezier(0.22, 1, 0.36, 1), transform 620ms cubic-bezier(0.22, 1, 0.36, 1); transition-delay: var(--wlr-rv-delay, 0ms); }
+  .wlr-rv { opacity: 0; transform: translate3d(0, 22px, 0); }
+  html[data-wlr-motion="fade"] .wlr-rv { transform: none; }
+  html[data-wlr-motion="scale"] .wlr-rv { transform: translate3d(0, 10px, 0) scale(0.965); }
+  html[data-wlr-motion="slide"] .wlr-rv { transform: translate3d(-18px, 0, 0); }
+  html[data-wlr-motion="slide"] .wlr-rv:nth-child(even) { transform: translate3d(18px, 0, 0); }
+}

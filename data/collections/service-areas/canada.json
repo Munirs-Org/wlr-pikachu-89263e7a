@@ -1,0 +1,291 @@
+{
+  "id": "6cf0fbca-3eda-4f93-b767-bf2ca8a87418",
+  "title": "Canada",
+  "slug": "canada",
+  "primaryKeyword": "e-commerce store in canada",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Shop the Collection",
+      "buttonLink": "/contact?service=E%20Commerce%20Store%20in%20Canada",
+      "buttonText": "Shop the Collection",
+      "description": "Browse Pikachu plush toys, figures, trading cards and apparel, then order online from anywhere in Canada."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. This is our Canadian service area, and shoppers across the country can browse the same Pokémon merchandise and anime collectibles catalogue online.",
+        "question": "Do you serve customers across Canada?"
+      },
+      {
+        "answer": "The store carries Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories, lifestyle products and limited-edition collectibles.",
+        "question": "What kinds of Pokémon products can I find?"
+      },
+      {
+        "answer": "Send a message through our contact page with the product name and your question. The team can help with sizing, edition details and order queries.",
+        "question": "How do I ask about a specific item or edition?"
+      },
+      {
+        "answer": "This page covers Canada. Visit our service areas page to find the region that applies to you, including our United Kingdom page.",
+        "question": "Can I shop if I am outside Canada?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=E%20Commerce%20Store%20in%20Canada",
+      "ctaText": "Shop the Collection",
+      "headline": "E Commerce Store in Canada",
+      "subheadline": "Pikachu brings plush toys, collectible figures, trading cards and apparel to Pokémon fans across Canada. Browse the collection and find your next favourite piece."
+    },
+    "slots": {},
+    "excerpt": "Pikachu brings plush toys, collectible figures, trading cards and apparel to Pokémon fans across Canada. Browse the collection and find your next favourite piec",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Collection",
+          "stepNumber": 1,
+          "description": "Explore plush toys, figures, trading cards, apparel and accessories by category or featured picks."
+        },
+        {
+          "title": "Choose Your Items",
+          "stepNumber": 2,
+          "description": "Check product details such as size, material and edition before adding your favourites."
+        },
+        {
+          "title": "Complete Your Order",
+          "stepNumber": 3,
+          "description": "Order online from anywhere in Canada and review your confirmation for next steps."
+        },
+        {
+          "title": "Get Support",
+          "stepNumber": 4,
+          "description": "Contact the team if you have questions about sizing, editions or an existing order."
+        }
+      ],
+      "headline": "How to Shop With Pikachu"
+    },
+    "features": [
+      {
+        "title": "Pokémon Merchandise Range",
+        "description": "Plush toys, figures, trading cards, apparel and accessories gathered in one easy-to-browse store."
+      },
+      {
+        "title": "Limited-Edition Finds",
+        "description": "Small-run collectibles and lifestyle products for fans who like pieces that feel special."
+      },
+      {
+        "title": "Canada-Wide Service Area",
+        "description": "Canadian shoppers can browse the same catalogue and order online from anywhere in the country."
+      },
+      {
+        "title": "Clear Product Details",
+        "description": "Listings explain size, material and edition so you know what you are choosing."
+      },
+      {
+        "title": "Help When You Need It",
+        "description": "Message the team for sizing, edition or order questions before and after purchase."
+      },
+      {
+        "title": "Gift-Friendly Browsing",
+        "description": "Category pages and featured picks make it simple to find a present for any fan."
+      }
+    ],
+    "overview": [
+      "Pikachu is an e-commerce store in Canada for Pokémon merchandise, anime collectibles and lifestyle products. This page covers what Canadian fans can shop, how ordering works and where to get help.",
+      "Whether you collect plush toys, chase limited-edition figures or gift apparel to a fellow fan, the store is built for browsing and buying from anywhere in Canada. Start with the collection, then reach out if you need a hand."
+    ],
+    "sections": [
+      {
+        "id": "offerings",
+        "bullets": [
+          "Pikachu plush toys in a range of sizes and styles",
+          "Collectible figures for display, desks and shelves",
+          "Pokémon trading cards for collectors and players",
+          "Apparel and accessories for everyday fan wear",
+          "Limited-edition collectibles released in small runs",
+          "Lifestyle products that bring Pokémon into daily routines"
+        ],
+        "eyebrow": "What We Offer",
+        "heading": "E Commerce Store in Canada Essentials",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "From plush toys to trading cards, the store gathers Pokémon merchandise and anime collectibles in one place for Canadian shoppers. Every category is easy to browse and clearly described."
+        ]
+      },
+      {
+        "id": "collection",
+        "bullets": [
+          "Featured picks highlight new and limited-edition pieces",
+          "Category pages make browsing plush, figures and cards simple",
+          "Gift-friendly options for birthdays and fan events",
+          "Product details explain size, material and edition where relevant",
+          "Save favourites and return when restocks land"
+        ],
+        "eyebrow": "Shop the Collection",
+        "heading": "Pokémon Merchandise for Canadian Fans",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "The collection is curated around characters fans know and love, with new finds added as limited-edition pieces become available. Browse by category or follow the featured picks to see what is fresh."
+        ]
+      },
+      {
+        "id": "ordering",
+        "bullets": [
+          "Browse the collection and select your items online",
+          "Review product details before you confirm your order",
+          "Contact our team for sizing, edition or order questions",
+          "Check your order confirmation for next steps",
+          "Reach out via our [contact page](/contact) any time"
+        ],
+        "eyebrow": "Ordering & Scheduling",
+        "heading": "How Ordering Works for Canadian Shoppers",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Ordering is handled online, so you can browse the collection, choose your items and complete your purchase from wherever you are in Canada. If you need help before or after ordering, our team is a message away."
+        ]
+      },
+      {
+        "id": "coverage",
+        "table": {
+          "rows": [
+            [
+              "Plush Toys",
+              "Pikachu plush toys in multiple sizes and styles"
+            ],
+            [
+              "Collectible Figures",
+              "Display-ready figures and anime collectibles"
+            ],
+            [
+              "Trading Cards",
+              "Pokémon trading cards for collectors and players"
+            ],
+            [
+              "Apparel & Accessories",
+              "Clothing, bags and everyday fan accessories"
+            ],
+            [
+              "Limited Editions",
+              "Small-run collectibles and lifestyle products"
+            ]
+          ],
+          "headers": [
+            "Category",
+            "What You'll Find"
+          ]
+        },
+        "bullets": [
+          "Canada-wide service area for the full Pikachu catalogue",
+          "See other regions on our [service areas page](/service-areas)",
+          "Fans in the UK can visit our [United Kingdom page](/service-areas/united-kingdom)",
+          "Questions about your area? [Contact us](/contact)"
+        ],
+        "eyebrow": "Service Area",
+        "heading": "Serving Pokémon Fans Across Canada",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "This page is the Canadian service area for Pikachu. Shoppers across the country can browse the same catalogue, and fans elsewhere can find their region on our service areas page."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "offerings",
+        "url": "/wlr-placeholder.svg",
+        "alt": "E Commerce Store in Canada Essentials"
+      },
+      {
+        "sectionId": "collection",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Pokémon Merchandise for Canadian Fans"
+      },
+      {
+        "sectionId": "ordering",
+        "url": "/wlr-placeholder.svg",
+        "alt": "How Ordering Works for Canadian Shoppers"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "E Commerce Store in Canada",
+    "firstH2": "Explore E Commerce Store In Canada",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/service-areas/canada",
+        "name": "E Commerce Store in Canada",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover e-commerce store in canada with Pikachu. Shop Pikachu plush toys, Pokémon cards, figures and apparel with dedicated client care in Canada.",
+        "serviceType": "e-commerce store in canada"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you serve customers across Canada?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. This is our Canadian service area, and shoppers across the country can browse the same Pokémon merchandise and anime collectibles catalogue online.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What kinds of Pokémon products can I find?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The store carries Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories, lifestyle products and limited-edition collectibles.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I ask about a specific item or edition?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Send a message through our contact page with the product name and your question. The team can help with sizing, edition details and order queries.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I shop if I am outside Canada?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "This page covers Canada. Visit our service areas page to find the region that applies to you, including our United Kingdom page.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover e-commerce store in canada with Pikachu. Shop Pikachu plush toys, Pokémon cards, figures and apparel with dedicated client care in Canada."
+      }
+    ],
+    "metaTitle": "E Commerce Store in Canada | Pikachu Collectibles",
+    "keywordDensity": 0.47,
+    "primaryKeyword": "e-commerce store in canada",
+    "metaDescription": "Discover e-commerce store in canada with Pikachu. Shop Pikachu plush toys, Pokémon cards, figures and apparel with dedicated client care in Canada.",
+    "focusKeywordInSlug": false
+  },
+  "updatedAt": "2026-12-28T18:39:56.908Z"
+}

@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "totalAssets": 2,
+  "assets": [
+    {
+      "slot": "01-brand-person",
+      "targetFile": "/assets/images/01-brand-person.webp",
+      "sourceFile": "website-images/01-brand-person.webp",
+      "sha256": "eb5af7359424c8adab3c6a489b7579af1bf39cd982f846d9a3c3903532111495"
+    },
+    {
+      "slot": "02-brand-photo",
+      "targetFile": "/assets/images/02-brand-photo.webp",
+      "sourceFile": "website-images/02-brand-photo.webp",
+      "sha256": "d772b310451a9b3923b4eddd0940c099d6ba75ed08feb6972f9419aa5a8e287b"
+    }
+  ]
+}

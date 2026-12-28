@@ -1,0 +1,254 @@
+{
+  "id": "d5a69f11-5aa7-4803-b0f5-5139cdb8efc0",
+  "title": "Stationery",
+  "slug": "stationery",
+  "primaryKeyword": "stationery",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Refresh Your Desk?",
+      "buttonLink": "/contact?service=Stationery",
+      "buttonText": "Contact Our Team",
+      "description": "Explore stationery in our shop or contact our team online for help choosing the right pieces for your routine."
+    },
+    "faqs": [
+      {
+        "answer": "Pikachu offers Pokémon-themed stationery for writing, planning and desk display. Browse the shop to see current pieces, or contact our team for help finding a style.",
+        "question": "What kinds of stationery does Pikachu offer?"
+      },
+      {
+        "answer": "The stationery range is aimed at Pokémon fans of all ages, from students to adult collectors. If you are unsure about a particular piece, our team can help.",
+        "question": "Is the stationery suitable for children and adult fans?"
+      },
+      {
+        "answer": "Yes. Stationery sits alongside plush toys, collectible figures, trading cards, apparel and accessories, so you can build a themed order in one place.",
+        "question": "Can I order stationery alongside other Pokémon merchandise?"
+      },
+      {
+        "answer": "Use our contact page to reach the team online. We can answer product questions and point you to the right listing in the shop.",
+        "question": "How do I ask a question about a stationery item?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Stationery",
+      "ctaText": "Contact Our Team",
+      "headline": "Stationery",
+      "subheadline": "Pokémon-themed stationery for everyday writing, planning and desk display. Bring a little Pikachu energy to your routine."
+    },
+    "slots": {
+      "ctaLink": "/contact",
+      "shopLink": "/shop",
+      "contactLink": "/contact",
+      "homeDecorLink": "/products/home-decor"
+    },
+    "excerpt": "Stationery from Pikachu brings Pokémon character to everyday writing and planning. The range is aimed at fans, students and collectors in the United States who ",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Stationery Range",
+          "stepNumber": 1,
+          "description": "Visit our shop to explore Pokémon-themed stationery and find pieces that suit your desk."
+        },
+        {
+          "title": "Choose Your Favourites",
+          "stepNumber": 2,
+          "description": "Pick the stationery pieces you want and add them to your cart."
+        },
+        {
+          "title": "Check Out Online",
+          "stepNumber": 3,
+          "description": "Complete your order through our online checkout when you are ready."
+        },
+        {
+          "title": "Reach Out Anytime",
+          "stepNumber": 4,
+          "description": "Contact our team if you have questions about stationery or your order."
+        }
+      ],
+      "headline": "How Ordering Stationery Works"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Pokémon Character Design",
+        "description": "Stationery decorated with familiar Pokémon characters for fans and collectors."
+      },
+      {
+        "title": "Everyday Desk Use",
+        "description": "Pieces for writing, planning and organising your daily study or work routine."
+      },
+      {
+        "title": "Gift-Ready for Fans",
+        "description": "A playful choice for students, collectors and Pokémon fans of all ages."
+      },
+      {
+        "title": "Collector-Friendly",
+        "description": "Sits alongside plush toys, figures and trading cards in your collection."
+      },
+      {
+        "title": "Easy Online Ordering",
+        "description": "Browse the range in our shop and add favourites to your cart."
+      },
+      {
+        "title": "Support When You Need It",
+        "description": "Contact our team online with questions before or after you order."
+      }
+    ],
+    "overview": [
+      "Stationery from Pikachu brings Pokémon character to the tools you use every day. It is made for fans, students, planners and collectors in the United States who want their desk to feel more playful and personal.",
+      "Browse the stationery range in our shop to find pieces that suit your routine, then contact our team online if you have questions before you order. You can also explore home decor for more Pokémon touches."
+    ],
+    "sections": [
+      {
+        "id": "stationery-range",
+        "bullets": [
+          "Pokémon-themed pieces for writing, planning and desk display",
+          "A playful fit for students, fans and collectors",
+          "Pairs with plush toys, figures and trading cards",
+          "Browse current stationery in our online shop",
+          "Ask our team for help choosing pieces"
+        ],
+        "eyebrow": "Stationery Collection",
+        "heading": "Explore Stationery for Every Desk",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Stationery at Pikachu is all about bringing Pokémon character into everyday writing, planning and desk organisation. The range is aimed at fans, students and collectors who want practical pieces with a playful look."
+        ]
+      },
+      {
+        "id": "whats-inside",
+        "bullets": [
+          "Writing and planning pieces with Pokémon character",
+          "Desk accessories that brighten a study or work setup",
+          "Collectible stationery for fans who display their favourites",
+          "Styles that sit alongside plush toys and figures",
+          "Easy to browse in the Pikachu shop"
+        ],
+        "eyebrow": "What You'll Find",
+        "heading": "Pokémon Stationery Essentials",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "The stationery selection covers the pieces you reach for during study, work and daily planning. Each item keeps Pokémon character front and centre so your desk feels like part of your collection."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "A dedicated Pokémon and anime collectibles store",
+          "Stationery alongside plush toys, figures and cards",
+          "Lifestyle products for fans and collectors",
+          "Limited-edition collectibles for display and gifting",
+          "Online support from our team in the United States"
+        ],
+        "eyebrow": "Why Pikachu",
+        "heading": "Why Fans Choose Pikachu",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Pikachu is built around Pokémon merchandise, anime collectibles and lifestyle products. That focus means stationery sits naturally alongside plush toys, figures, trading cards, apparel and accessories in one store."
+        ]
+      },
+      {
+        "id": "how-to-order",
+        "bullets": [
+          "Visit the shop to see current stationery",
+          "Add your chosen pieces to the cart",
+          "Complete your order through online checkout",
+          "Contact our team with any questions",
+          "Explore home decor for matching Pokémon touches"
+        ],
+        "eyebrow": "How It Works",
+        "heading": "Ordering Stationery Online",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Ordering stationery is simple. Browse the shop, choose the pieces you want and add them to your cart. If you need help before or after ordering, our team is available online."
+        ]
+      }
+    ],
+    "description": "Stationery from Pikachu brings Pokémon character to everyday writing and planning. The range is aimed at fans, students and collectors in the United States who want playful desk essentials. Browse the shop to see the stationery selection and contact our team with any questions.",
+    "ownerProduct": null,
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Stationery",
+    "firstH2": "Explore Stationery",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/products/stationery",
+        "name": "Stationery",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover stationery with Pikachu. Featuring verified standards and dedicated client care in United States. Connect with our team online today.",
+        "serviceType": "stationery"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What kinds of stationery does Pikachu offer?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Pikachu offers Pokémon-themed stationery for writing, planning and desk display. Browse the shop to see current pieces, or contact our team for help finding a style.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is the stationery suitable for children and adult fans?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The stationery range is aimed at Pokémon fans of all ages, from students to adult collectors. If you are unsure about a particular piece, our team can help.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I order stationery alongside other Pokémon merchandise?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Stationery sits alongside plush toys, collectible figures, trading cards, apparel and accessories, so you can build a themed order in one place.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I ask a question about a stationery item?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use our contact page to reach the team online. We can answer product questions and point you to the right listing in the shop.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover stationery with Pikachu. Featuring verified standards and dedicated client care in United States. Connect with our team online today."
+      }
+    ],
+    "metaTitle": "Stationery: What We Do and How It Works | Pikachu",
+    "keywordDensity": 4.53,
+    "primaryKeyword": "stationery",
+    "metaDescription": "Discover stationery with Pikachu. Featuring verified standards and dedicated client care in United States. Connect with our team online today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T18:41:47.356Z"
+}

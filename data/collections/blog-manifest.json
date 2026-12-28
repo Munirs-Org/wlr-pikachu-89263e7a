@@ -1,0 +1,56 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-28T18:42:32.689Z",
+  "posts": [
+    {
+      "id": "47a593ce-8bca-4977-b5d3-b6e9405256ea",
+      "title": "How to Compare E-commerce store Quality",
+      "slug": "how-to-compare-e-commerce-store-quality",
+      "url": "/blog/how-to-compare-e-commerce-store-quality",
+      "categorySlug": "pikachu-plush-toys",
+      "categoryName": "Pikachu Plush Toys",
+      "tags": [],
+      "excerpt": "How to Compare E-commerce store Quality examines the essential standards, practical workflows, and decision criteria behind how to compare e-commerce store.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-28T18:40:20.411Z"
+    },
+    {
+      "id": "0ebb1a0c-30fe-4132-9602-93bc66ddffe2",
+      "title": "Pikachu plush toys vs Collectible figures",
+      "slug": "pikachu-plush-toys-vs-collectible-figures",
+      "url": "/blog/pikachu-plush-toys-vs-collectible-figures",
+      "categorySlug": "pikachu-plush-toys",
+      "categoryName": "Pikachu Plush Toys",
+      "tags": [],
+      "excerpt": "Pikachu plush toys vs Collectible figures examines the essential standards, practical workflows, and decision criteria behind pikachu plush toys vs.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-28T18:40:17.021Z"
+    },
+    {
+      "id": "145eed17-e3bf-4ee6-a286-7d1f253b9d8e",
+      "title": "How to Choose Pikachu plush toys",
+      "slug": "how-to-choose-pikachu-plush-toys",
+      "url": "/blog/how-to-choose-pikachu-plush-toys",
+      "categorySlug": "pikachu-plush-toys",
+      "categoryName": "Pikachu Plush Toys",
+      "tags": [],
+      "excerpt": "How to Choose Pikachu plush toys examines the essential standards, practical workflows, and decision criteria behind how to choose pikachu plush toys across.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-28T18:40:19.297Z"
+    },
+    {
+      "id": "ee230e83-ea94-4677-8d4f-d193511fb4d0",
+      "title": "7 Mistakes Buyers Make with E-commerce store",
+      "slug": "7-mistakes-buyers-make-with-e-commerce-store",
+      "url": "/blog/7-mistakes-buyers-make-with-e-commerce-store",
+      "categorySlug": "collectible-figures",
+      "categoryName": "Collectible Figures",
+      "tags": [],
+      "excerpt": "7 Mistakes Buyers Make with E-commerce store examines the essential standards, practical workflows, and decision criteria behind 7 mistakes buyers make.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-28T18:40:18.766Z"
+    }
+  ]
+}

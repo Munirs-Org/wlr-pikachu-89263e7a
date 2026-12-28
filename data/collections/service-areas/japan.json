@@ -1,0 +1,266 @@
+{
+  "id": "dd6b1a7a-b350-41c6-b1e5-8cf789d5ba76",
+  "title": "Japan",
+  "slug": "japan",
+  "primaryKeyword": "e-commerce store in japan",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Explore Pokémon Merchandise?",
+      "buttonLink": "/contact?service=E%20Commerce%20Store%20in%20Japan",
+      "buttonText": "Shop the Collection",
+      "description": "Browse Pikachu plush toys, collectible figures, trading cards, apparel, accessories, and limited-edition collectibles for Japan."
+    },
+    "faqs": [
+      {
+        "answer": "Pikachu offers Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories, and limited-edition collectibles for fans in Japan.",
+        "question": "What Pokémon merchandise does Pikachu offer in Japan?"
+      },
+      {
+        "answer": "Visit the /service-areas page for regional information, or contact our team through /contact for help with Japan service area questions.",
+        "question": "How do I find service area details for Japan?"
+      },
+      {
+        "answer": "Yes. You can view the Australia service area page at /service-areas/australia and explore the full service areas directory at /service-areas.",
+        "question": "Can I explore Pikachu service areas outside Japan?"
+      },
+      {
+        "answer": "Contact our team via /contact with your question about Pokémon merchandise, availability, or service area details.",
+        "question": "What should I do if I have a product question?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=E%20Commerce%20Store%20in%20Japan",
+      "ctaText": "Shop the Collection",
+      "headline": "E Commerce Store in Japan",
+      "subheadline": "Discover Pikachu merchandise for fans across Japan. Explore plush toys, collectible figures, trading cards, apparel, and limited-edition collectibles."
+    },
+    "slots": {
+      "contactLink": "/contact",
+      "australiaLink": "/service-areas/australia",
+      "serviceAreasLink": "/service-areas"
+    },
+    "excerpt": "Discover Pikachu merchandise for fans across Japan. Explore plush toys, collectible figures, trading cards, apparel, and limited-edition collectibles.",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Collection",
+          "stepNumber": 1,
+          "description": "Explore plush toys, figures, trading cards, apparel, accessories, and limited-edition collectibles."
+        },
+        {
+          "title": "Check Service Area Details",
+          "stepNumber": 2,
+          "description": "Visit the service areas page to confirm Japan coverage and regional information."
+        },
+        {
+          "title": "Contact Our Team",
+          "stepNumber": 3,
+          "description": "Reach out with product questions or availability inquiries through our contact page."
+        },
+        {
+          "title": "Shop the Collection",
+          "stepNumber": 4,
+          "description": "Choose the Pokémon merchandise that fits your collection and lifestyle."
+        }
+      ],
+      "headline": "How to Explore Pikachu in Japan"
+    },
+    "features": [
+      {
+        "title": "Pokémon Merchandise Focus",
+        "description": "Shop plush toys, figures, trading cards, apparel, accessories, and limited-edition collectibles in one place."
+      },
+      {
+        "title": "Collector-Friendly Categories",
+        "description": "Browse organized product lines for plush, figures, cards, apparel, and accessories."
+      },
+      {
+        "title": "Limited-Edition Finds",
+        "description": "Discover limited-edition collectibles and special items for Pokémon fans."
+      },
+      {
+        "title": "Lifestyle Products",
+        "description": "Find apparel and accessories that bring Pokémon into everyday life."
+      },
+      {
+        "title": "Japan Service Area",
+        "description": "Access dedicated service area information for fans across Japan."
+      },
+      {
+        "title": "Dedicated Support",
+        "description": "Contact our team for help with product questions and service area details."
+      }
+    ],
+    "overview": [
+      "Pikachu brings its Pokémon merchandise collection to fans across Japan. This service area page helps you explore plush toys, collectible figures, trading cards, apparel, accessories, and limited-edition collectibles available for Japan.",
+      "Whether you are a longtime collector or a new fan, this page outlines how to browse the collection and connect with our team. Use the links to explore service areas or contact us for help."
+    ],
+    "sections": [
+      {
+        "id": "offerings",
+        "bullets": [
+          "Pikachu plush toys for fans of all ages",
+          "Collectible figures and display pieces",
+          "Pokémon trading cards and accessories",
+          "Apparel and lifestyle products",
+          "Limited-edition collectibles"
+        ],
+        "eyebrow": "Japan Service Area",
+        "heading": "E Commerce Store In Japan Offerings",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Pikachu serves Pokémon fans across Japan with a curated selection of merchandise. Browse plush toys, collectible figures, trading cards, apparel, accessories, and limited-edition collectibles from one dedicated store."
+        ]
+      },
+      {
+        "id": "browse",
+        "bullets": [
+          "Plush toys featuring Pikachu and friends",
+          "Figures for display and collecting",
+          "Trading cards for players and collectors",
+          "Apparel and accessories for daily wear",
+          "Limited-edition drops for special finds"
+        ],
+        "eyebrow": "Shop the Collection",
+        "heading": "Browse Pokémon Merchandise for Japan",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Explore categories built for collectors and casual fans. Each product line is organized so you can quickly find the Pokémon items that match your interests."
+        ]
+      },
+      {
+        "id": "how-it-works",
+        "bullets": [
+          "Visit /service-areas for regional details",
+          "Contact our team via /contact",
+          "Explore /service-areas/australia for Australia",
+          "Review local FAQs before reaching out"
+        ],
+        "eyebrow": "Scheduling Details",
+        "heading": "How to Connect With Pikachu",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Reach out to our team for help with product questions, availability, or service area details. We guide you through browsing the collection and connecting with the right resources."
+        ]
+      },
+      {
+        "id": "why-pikachu",
+        "bullets": [
+          "Dedicated Pokémon merchandise selection",
+          "Collector-friendly product categories",
+          "Lifestyle products for everyday fans",
+          "Limited-edition collectibles to watch",
+          "Support for Japan service area inquiries"
+        ],
+        "eyebrow": "Why Pikachu",
+        "heading": "Why Fans Choose Pikachu",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Pikachu focuses on Pokémon merchandise and anime collectibles, giving fans a dedicated place to explore plush toys, figures, cards, apparel, and limited-edition items."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "offerings",
+        "url": "/wlr-placeholder.svg",
+        "alt": "E Commerce Store In Japan Offerings"
+      },
+      {
+        "sectionId": "browse",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Browse Pokémon Merchandise for Japan"
+      },
+      {
+        "sectionId": "how-it-works",
+        "url": "/wlr-placeholder.svg",
+        "alt": "How to Connect With Pikachu"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "E Commerce Store in Japan",
+    "firstH2": "Explore E Commerce Store In Japan",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/service-areas/japan",
+        "name": "E Commerce Store in Japan",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover e-commerce store in japan with Pikachu. Featuring verified standards and dedicated client care in United States. Call our team now.",
+        "serviceType": "e-commerce store in japan"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What Pokémon merchandise does Pikachu offer in Japan?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Pikachu offers Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories, and limited-edition collectibles for fans in Japan.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I find service area details for Japan?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Visit the /service-areas page for regional information, or contact our team through /contact for help with Japan service area questions.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I explore Pikachu service areas outside Japan?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. You can view the Australia service area page at /service-areas/australia and explore the full service areas directory at /service-areas.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What should I do if I have a product question?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Contact our team via /contact with your question about Pokémon merchandise, availability, or service area details.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover e-commerce store in japan with Pikachu. Featuring verified standards and dedicated client care in United States. Call our team now."
+      }
+    ],
+    "metaTitle": "E Commerce Store In Japan in United States | Pikachu",
+    "keywordDensity": 0,
+    "primaryKeyword": "e-commerce store in japan",
+    "metaDescription": "Discover e-commerce store in japan with Pikachu. Featuring verified standards and dedicated client care in United States. Call our team now.",
+    "focusKeywordInSlug": false
+  },
+  "updatedAt": "2026-12-28T18:40:43.096Z"
+}

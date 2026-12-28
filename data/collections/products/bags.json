@@ -1,0 +1,248 @@
+{
+  "id": "43d68497-64dc-44e4-b828-0171288a5703",
+  "title": "Bags",
+  "slug": "bags",
+  "primaryKeyword": "bags",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Find Your Next Bag",
+      "buttonLink": "/contact?service=Bags",
+      "buttonText": "Contact Us",
+      "description": "Browse the Pikachu collection and pick a bag that fits your style, your collection or a gift for a Pokémon fan. Questions? Reach out through the contact page."
+    },
+    "faqs": [
+      {
+        "answer": "The store focuses on Pokémon merchandise and anime collectibles, with bags chosen to fit that playful, collectible theme. Browse the shop to see current styles, or contact us for help.",
+        "question": "What kinds of bags does Pikachu offer?"
+      },
+      {
+        "answer": "Yes. Bags are selected to complement plush toys, collectible figures, trading cards, apparel and phone accessories. Check the shop for matching picks.",
+        "question": "Can I pair a bag with other Pokémon items?"
+      },
+      {
+        "answer": "Our store serves shoppers in the United States. For specific delivery questions, please reach out through the contact page so the team can help.",
+        "question": "Do you serve shoppers in the United States?"
+      },
+      {
+        "answer": "Contact the Pikachu team through the contact page with your questions about styles, pairings or gifting. They can help you compare options.",
+        "question": "How do I get help choosing a bag?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Bags",
+      "ctaText": "Contact Us",
+      "headline": "Bags",
+      "subheadline": "Carry your fandom wherever you go with Pokémon bags from Pikachu. Find playful styles for everyday outings and collector shelves alike."
+    },
+    "slots": {},
+    "excerpt": "Bags from Pikachu are part of a Pokémon merchandise and anime collectibles store built for fans. The collection focuses on playful, collectible style that pairs",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Collection",
+          "stepNumber": 1,
+          "description": "Explore bags in the shop and compare styles that suit your carry or display plans."
+        },
+        {
+          "title": "Pick Your Pairings",
+          "stepNumber": 2,
+          "description": "Check plush toys, figures, apparel and phone accessories to build a matching set."
+        },
+        {
+          "title": "Ask Questions",
+          "stepNumber": 3,
+          "description": "Reach out through the contact page if you want help choosing the right bag."
+        },
+        {
+          "title": "Place Your Order",
+          "stepNumber": 4,
+          "description": "Add your chosen bag to the cart and complete checkout when ready."
+        }
+      ],
+      "headline": "How Ordering Works"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Pokémon Style",
+        "description": "Bags designed to celebrate Pikachu and the wider Pokémon world."
+      },
+      {
+        "title": "Everyday Carry",
+        "description": "Practical shapes for daily outings, commutes and casual plans."
+      },
+      {
+        "title": "Collector Friendly",
+        "description": "Styles that look at home beside plush toys and figures."
+      },
+      {
+        "title": "Gift Ready",
+        "description": "A fun pick for birthdays, holidays or surprises for anime fans."
+      },
+      {
+        "title": "Pairs With Merch",
+        "description": "Match with apparel, trading cards and phone accessories."
+      },
+      {
+        "title": "United States Fans",
+        "description": "Chosen for Pokémon fans shopping across the United States."
+      }
+    ],
+    "overview": [
+      "Bags at Pikachu bring Pokémon style to your daily carry. This collection is for fans who want practical accessories that show off their love for the series, from casual outings to display shelves.",
+      "Browse bags designed to pair with plush toys, figures, apparel and trading cards. Every piece is chosen to fit the playful, collectible spirit of the Pikachu store."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Everyday carry styles for daily outings",
+          "Collector-friendly designs for display",
+          "Styles that complement plush toys and figures",
+          "Accessories that pair with apparel and cards",
+          "Limited-edition collectible finds to watch for"
+        ],
+        "eyebrow": "The Collection",
+        "heading": "Explore Bags",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Our bags range from playful everyday carry to display-worthy collector pieces. Each one is selected to match the Pokémon merchandise, anime collectibles and lifestyle products that fill the Pikachu store."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Curated to match the Pikachu store theme",
+          "Fun for everyday use or display",
+          "Easy gifting for Pokémon fans",
+          "Pairs well with plush and figures",
+          "Browse the full shop for matching picks"
+        ],
+        "eyebrow": "Fan Favorites",
+        "heading": "Why Fans Choose Our Bags",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Pikachu is built around Pokémon merchandise and anime collectibles, so bags here are chosen to feel like part of the same world. Shoppers across the United States come for styles that are fun to carry and easy to gift."
+        ]
+      },
+      {
+        "id": "pairings",
+        "bullets": [
+          "Match a bag to your favorite plush",
+          "Coordinate with figures and trading cards",
+          "Add apparel for a full themed look",
+          "Pair with [phone accessories](/products/phone-accessories)",
+          "Browse the [shop](/shop) for matching picks"
+        ],
+        "eyebrow": "Style Pairings",
+        "heading": "Pair Bags With Your Collection",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Bags work best as part of a bigger Pokémon setup. Mix them with plush toys, collectible figures, trading cards and apparel to build a look that feels personal, whether you are heading out or arranging a shelf."
+        ]
+      },
+      {
+        "id": "support",
+        "bullets": [
+          "Ask about styles, pairings or gifting",
+          "Get help choosing a bag for your collection",
+          "Contact the team via [contact page](/contact)",
+          "Check the [shop](/shop) for the full range"
+        ],
+        "eyebrow": "Ordering & Support",
+        "heading": "Questions Before You Carry",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Not sure which bag fits your collection? The Pikachu team is happy to help you compare styles and choose a piece that suits your everyday carry or display plans. Reach out any time through the contact page."
+        ]
+      }
+    ],
+    "description": "Bags from Pikachu are part of a Pokémon merchandise and anime collectibles store built for fans. The collection focuses on playful, collectible style that pairs with plush toys, figures, trading cards and apparel. Browse the shop to find a bag that suits your everyday carry or display.",
+    "ownerProduct": null,
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Bags",
+    "firstH2": "Explore Bags",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/products/bags",
+        "name": "Bags",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Shop bags at Pikachu: Pokémon-themed bags and accessories for fans across the United States. Browse the collection and contact us with questions.",
+        "serviceType": "bags"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What kinds of bags does Pikachu offer?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The store focuses on Pokémon merchandise and anime collectibles, with bags chosen to fit that playful, collectible theme. Browse the shop to see current styles, or contact us for help.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I pair a bag with other Pokémon items?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Bags are selected to complement plush toys, collectible figures, trading cards, apparel and phone accessories. Check the shop for matching picks.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve shoppers in the United States?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our store serves shoppers in the United States. For specific delivery questions, please reach out through the contact page so the team can help.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I get help choosing a bag?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Contact the Pikachu team through the contact page with your questions about styles, pairings or gifting. They can help you compare options.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Shop bags at Pikachu: Pokémon-themed bags and accessories for fans across the United States. Browse the collection and contact us with questions."
+      }
+    ],
+    "metaTitle": "Bags | Pokémon Bags & Accessories | Pikachu US",
+    "keywordDensity": 2.48,
+    "primaryKeyword": "bags",
+    "metaDescription": "Shop bags at Pikachu: Pokémon-themed bags and accessories for fans across the United States. Browse the collection and contact us with questions.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T18:41:07.136Z"
+}

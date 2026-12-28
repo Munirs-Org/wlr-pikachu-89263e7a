@@ -1,0 +1,249 @@
+{
+  "id": "78e43a1d-6fd3-44dc-bb12-a93b0fe4a49a",
+  "title": "Gift Sets",
+  "slug": "gift-sets",
+  "primaryKeyword": "gift sets",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Need Help Choosing Gift Sets?",
+      "buttonLink": "/contact?service=Gift%20Sets",
+      "buttonText": "Contact Us",
+      "description": "Our team can help you find gift sets for Pokémon fans. Reach out through our [contact page](/contact) for guidance."
+    },
+    "faqs": [
+      {
+        "answer": "Pikachu gift sets feature Pokémon merchandise such as plush toys, collectible figures, trading cards, apparel, accessories, and limited-edition collectibles. Browse the shop to see current gift set options.",
+        "question": "What types of gift sets does Pikachu offer?"
+      },
+      {
+        "answer": "Limited-edition collectibles are part of our Pokémon merchandise range and may be available in select gift sets. Visit the limited-edition collectibles page or contact our team to ask about current options.",
+        "question": "Can I include limited-edition collectibles in a gift set?"
+      },
+      {
+        "answer": "Consider what the fan enjoys, such as plush toys, figures, trading cards, apparel, or accessories. Our team can help you compare gift sets if you contact us.",
+        "question": "How do I choose a gift set for a Pokémon fan?"
+      },
+      {
+        "answer": "For questions about gift sets, reach out through our contact page. Our team supports shoppers in the United States and can help with selection questions.",
+        "question": "Where can I get help with a gift set order?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Gift%20Sets",
+      "ctaText": "Contact Us",
+      "headline": "Gift Sets",
+      "subheadline": "Find Pokémon gift sets featuring plush toys, collectible figures, trading cards, apparel, and accessories. Pikachu helps you choose a gift set for fans across the United States."
+    },
+    "slots": {},
+    "excerpt": "Gift Sets from Pikachu bring together Pokémon merchandise for fans and collectors. Explore gift sets featuring plush toys, collectible figures, trading cards, a",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse Gift Sets",
+          "stepNumber": 1,
+          "description": "Visit the shop to explore available Pokémon gift sets and see what each set includes."
+        },
+        {
+          "title": "Pick a Set",
+          "stepNumber": 2,
+          "description": "Choose a gift set that matches the recipient's interests, from plush toys to trading cards."
+        },
+        {
+          "title": "Add to Cart",
+          "stepNumber": 3,
+          "description": "Add your selected gift set to the cart and review your choices before checkout."
+        },
+        {
+          "title": "Ask for Help",
+          "stepNumber": 4,
+          "description": "Contact our team if you need help choosing or comparing gift sets."
+        }
+      ],
+      "headline": "How to Choose Gift Sets"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Curated Pokémon Merchandise",
+        "description": "Gift sets bring together plush toys, figures, cards, apparel, and accessories for fans."
+      },
+      {
+        "title": "Options for Every Fan",
+        "description": "Choose gift sets for plush lovers, figure collectors, card players, or apparel fans."
+      },
+      {
+        "title": "Limited-Edition Finds",
+        "description": "Select gift sets may include limited-edition collectibles for standout gifting."
+      },
+      {
+        "title": "Help Choosing Gifts",
+        "description": "Contact our team for guidance on picking a gift set for a Pokémon fan."
+      },
+      {
+        "title": "Online Shopping",
+        "description": "Browse gift sets in our shop and add favorites to your cart."
+      },
+      {
+        "title": "United States Support",
+        "description": "Our team supports shoppers across the United States with gift set questions."
+      }
+    ],
+    "overview": [
+      "Pikachu gift sets are curated selections of Pokémon merchandise for fans and collectors. This page explains what gift sets include and how to choose one for birthdays, holidays, or everyday surprises.",
+      "Whether you are shopping for a plush toy lover or a trading card collector, our gift sets bring together items from our Pokémon store. Browse the options and contact our team if you want help selecting a set."
+    ],
+    "sections": [
+      {
+        "id": "explore-gift-sets",
+        "bullets": [
+          "Curated Pokémon merchandise for fans and collectors",
+          "Includes plush toys, figures, cards, apparel, and accessories",
+          "Options for birthdays, holidays, and everyday gifting",
+          "Limited-edition collectibles available in select sets",
+          "Browse all gift sets in our [shop](/shop)"
+        ],
+        "eyebrow": "Gift Sets Overview",
+        "heading": "Explore Gift Sets",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Gift sets from Pikachu combine Pokémon merchandise into a ready-to-give option. Each set is built around fan favorites, from plush toys and figures to trading cards, apparel, and accessories."
+        ]
+      },
+      {
+        "id": "whats-inside",
+        "bullets": [
+          "Plush toys for fans who love cuddly characters",
+          "Collectible figures for display and collecting",
+          "Pokémon trading cards for players and collectors",
+          "Apparel and accessories for everyday wear",
+          "Explore [limited-edition collectibles](/products/limited-edition-collectibles) for standout gifts"
+        ],
+        "eyebrow": "Inside the Set",
+        "heading": "Gift Sets for Every Pokémon Fan",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Our gift sets draw from the Pokémon merchandise range at Pikachu. You can find sets centered on plush toys, collectible figures, trading cards, apparel, accessories, and limited-edition collectibles."
+        ]
+      },
+      {
+        "id": "why-pikachu",
+        "bullets": [
+          "Specialist Pokémon merchandise store",
+          "Gift sets for fans, collectors, and casual shoppers",
+          "Support for choosing the right gift set",
+          "Online shopping with help from our team",
+          "Contact us for personalized [gift set guidance](/contact)"
+        ],
+        "eyebrow": "Why Pikachu",
+        "heading": "Why Choose Pikachu Gift Sets",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Pikachu focuses on Pokémon merchandise and anime collectibles, so gift sets are assembled with fans in mind. Our team helps shoppers in the United States find gift sets that match the recipient's interests."
+        ]
+      },
+      {
+        "id": "how-to-order",
+        "bullets": [
+          "Browse gift sets in the [shop](/shop)",
+          "Review the Pokémon items included in each set",
+          "Add your chosen gift set to the cart",
+          "Contact our team with [gift set questions](/contact)",
+          "Check [limited-edition collectibles](/products/limited-edition-collectibles) for special items"
+        ],
+        "eyebrow": "How to Order",
+        "heading": "Ordering Gift Sets Online",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Start by browsing the shop to see available gift sets. If you need help comparing options or choosing a set for a specific fan, our team is available through the contact page."
+        ]
+      }
+    ],
+    "description": "Gift Sets from Pikachu bring together Pokémon merchandise for fans and collectors. Explore gift sets featuring plush toys, collectible figures, trading cards, apparel, accessories, and limited-edition collectibles. Contact our team for help choosing a gift set.",
+    "ownerProduct": null,
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Gift Sets",
+    "firstH2": "Explore Gift Sets",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/products/gift-sets",
+        "name": "Gift Sets",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover gift sets with Pikachu. Featuring verified standards and dedicated client care in United States. Connect with our team online today.",
+        "serviceType": "gift sets"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What types of gift sets does Pikachu offer?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Pikachu gift sets feature Pokémon merchandise such as plush toys, collectible figures, trading cards, apparel, accessories, and limited-edition collectibles. Browse the shop to see current gift set options.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I include limited-edition collectibles in a gift set?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Limited-edition collectibles are part of our Pokémon merchandise range and may be available in select gift sets. Visit the limited-edition collectibles page or contact our team to ask about current options.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I choose a gift set for a Pokémon fan?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Consider what the fan enjoys, such as plush toys, figures, trading cards, apparel, or accessories. Our team can help you compare gift sets if you contact us.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Where can I get help with a gift set order?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "For questions about gift sets, reach out through our contact page. Our team supports shoppers in the United States and can help with selection questions.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover gift sets with Pikachu. Featuring verified standards and dedicated client care in United States. Connect with our team online today."
+      }
+    ],
+    "metaTitle": "Gift Sets: What We Do and How It Works | Pikachu",
+    "keywordDensity": 9.19,
+    "primaryKeyword": "gift sets",
+    "metaDescription": "Discover gift sets with Pikachu. Featuring verified standards and dedicated client care in United States. Connect with our team online today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T18:42:18.719Z"
+}

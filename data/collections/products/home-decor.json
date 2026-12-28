@@ -1,0 +1,134 @@
+{
+  "id": "db73d925-04a9-42ca-bf89-8add45e2dcb1",
+  "title": "Home Décor",
+  "slug": "home-decor",
+  "primaryKeyword": "home décor",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Schedule Home Décor?",
+      "buttonLink": "/contact?service=Home%20D%C3%A9cor",
+      "buttonText": "Contact Us",
+      "description": "Request a tailored estimate from Pikachu or reach out directly with your questions."
+    },
+    "faqs": [
+      {
+        "answer": "Use our contact page to share what you are looking for regarding home décor and our team will follow up promptly.",
+        "question": "How can I request more information about home décor?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Home%20D%C3%A9cor",
+      "ctaText": "Add to Cart",
+      "headline": "Home Décor",
+      "subheadline": "Home Décor from Pikachu."
+    },
+    "slots": {},
+    "excerpt": "Home Décor from Pikachu.",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Home Décor Scope & Craft",
+        "description": "Tailored home décor delivered by Pikachu for United States."
+      },
+      {
+        "title": "Clear Standards & Expectations",
+        "description": "Transparent scope review, careful preparation, and verified quality checks on every home décor engagement."
+      },
+      {
+        "title": "Direct Scheduling & Support",
+        "description": "Reach out to confirm availability, timing, and answers specific to home décor."
+      }
+    ],
+    "overview": [
+      "Home Décor from Pikachu."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "eyebrow": "Product Context",
+        "heading": "Home décor options and details",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Home Décor from Pikachu."
+        ]
+      },
+      {
+        "id": "key-dimensions",
+        "bullets": [
+          "Home Décor Baseline: Structured discovery and verification anchored to Pikachu standards.",
+          "Execution Discipline: Clear milestones and transparent review gates from kickoff through handoff.",
+          "Measurable Impact: Concrete metrics and ongoing visibility after launch."
+        ],
+        "eyebrow": "Key Scope",
+        "heading": "Home Décor Breakdown & Deliverables",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every home décor engagement with Pikachu aligns technical execution, measurable controls, and clear documentation around your goals."
+        ]
+      }
+    ],
+    "description": "Home Décor from Pikachu.",
+    "ownerProduct": null,
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Home Décor",
+    "firstH2": "Home décor options and details",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/products/home-decor",
+        "name": "Home Décor",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Home décor: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast support and ",
+        "serviceType": "home décor"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How can I request more information about home décor?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use our contact page to share what you are looking for regarding home décor and our team will follow up promptly.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Home décor: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast support and "
+      }
+    ],
+    "metaTitle": "Home Décor: What We Do and How It Works | Pikachu",
+    "keywordDensity": 16.83,
+    "primaryKeyword": "home décor",
+    "metaDescription": "Home décor: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast support and ",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T18:41:52.333Z"
+}

@@ -1,0 +1,264 @@
+{
+  "id": "e375a041-0de4-4f97-b55f-aff0ba749034",
+  "title": "Europe",
+  "slug": "europe",
+  "primaryKeyword": "e-commerce store in europe",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Explore Pokémon Merchandise in Europe?",
+      "buttonLink": "/contact?service=E%20Commerce%20Store%20in%20Europe",
+      "buttonText": "Shop the Collection",
+      "description": "Browse Pikachu plush toys, figures, trading cards, apparel, accessories and limited-edition collectibles built for fans across Europe."
+    },
+    "faqs": [
+      {
+        "answer": "Pikachu offers Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories and limited-edition collectibles for fans across Europe.",
+        "question": "What Pokémon merchandise does Pikachu offer in Europe?"
+      },
+      {
+        "answer": "Use the /contact page to reach the team with product questions, availability checks or scheduling details for Europe.",
+        "question": "How do I contact Pikachu about an order in Europe?"
+      },
+      {
+        "answer": "Yes. Visit /service-areas for the full list of service areas and /service-areas/japan for the Japan page.",
+        "question": "Does Pikachu serve other regions?"
+      },
+      {
+        "answer": "Limited-edition collectibles are offered when available, so check the collection regularly and contact the team for current details.",
+        "question": "Are limited-edition collectibles always available?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=E%20Commerce%20Store%20in%20Europe",
+      "ctaText": "Shop the Collection",
+      "headline": "E Commerce Store in Europe",
+      "subheadline": "Pikachu brings Pokémon plush toys, collectible figures, trading cards, apparel and limited-edition finds to fans across Europe. Explore a curated e-commerce store built for collectors and everyday fans."
+    },
+    "slots": {},
+    "excerpt": "Pikachu brings Pokémon plush toys, collectible figures, trading cards, apparel and limited-edition finds to fans across Europe. Explore a curated e-commerce sto",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Collection",
+          "stepNumber": 1,
+          "description": "Explore Pikachu plush toys, figures, trading cards, apparel, accessories and limited-edition collectibles."
+        },
+        {
+          "title": "Check Product Details",
+          "stepNumber": 2,
+          "description": "Review item descriptions and availability for Europe before choosing your favorites."
+        },
+        {
+          "title": "Contact for Support",
+          "stepNumber": 3,
+          "description": "Use /contact for questions about products, scheduling or limited-edition releases."
+        },
+        {
+          "title": "Follow Limited Releases",
+          "stepNumber": 4,
+          "description": "Keep an eye on limited-edition collectibles and new Pokémon merchandise."
+        }
+      ],
+      "headline": "How to Shop Pikachu in Europe"
+    },
+    "features": [
+      {
+        "title": "Curated Pokémon Merchandise",
+        "description": "Pikachu plush toys, collectible figures, trading cards, apparel and accessories in one Europe-focused store."
+      },
+      {
+        "title": "Limited-Edition Collectibles",
+        "description": "Limited-edition collectibles for fans who want standout Pokémon pieces."
+      },
+      {
+        "title": "Collector-Friendly Selection",
+        "description": "Trading cards, figures and anime collectibles chosen for collectors and everyday fans."
+      },
+      {
+        "title": "Lifestyle Apparel & Accessories",
+        "description": "Apparel and accessories that bring Pokémon style into daily life."
+      },
+      {
+        "title": "Europe Service Area",
+        "description": "Dedicated Europe page with product guidance and support through /contact."
+      },
+      {
+        "title": "Easy Product Discovery",
+        "description": "Browse plush, figures, cards, apparel and accessories by category."
+      }
+    ],
+    "overview": [
+      "This page is the Europe service area for Pikachu, an e-commerce store specializing in Pokémon merchandise, anime collectibles and lifestyle products. It is built for fans and collectors across Europe who want Pikachu plush toys, figures, trading cards, apparel and accessories in one place.",
+      "Browse the collection, check availability for Europe, and contact the team with questions about products, scheduling or limited-edition releases. The goal is a simple, reliable way to shop Pokémon collectibles from Europe."
+    ],
+    "sections": [
+      {
+        "id": "europe-service-area",
+        "bullets": [
+          "Pikachu plush toys, figures and trading cards",
+          "Apparel, accessories and lifestyle products",
+          "Limited-edition collectibles when available",
+          "Europe-focused product guidance and support",
+          "Contact the team through /contact"
+        ],
+        "eyebrow": "Europe Service Area",
+        "heading": "E Commerce Store in Europe for Fans",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Pikachu serves fans across Europe with a focused e-commerce store for Pokémon merchandise, anime collectibles and lifestyle products. This page explains what is available, how to get support and where to find the collection."
+        ]
+      },
+      {
+        "id": "collection-highlights",
+        "bullets": [
+          "Pikachu plush toys in collectible styles",
+          "Collectible figures and anime collectibles",
+          "Pokémon trading cards for collectors",
+          "Apparel and accessories for daily wear",
+          "Limited-edition collectibles for standout displays"
+        ],
+        "eyebrow": "Collection Highlights",
+        "heading": "Pokémon Merchandise for Europe",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "The Pikachu collection brings together plush toys, collectible figures, trading cards, apparel and accessories for Pokémon fans. Each category is chosen to suit collectors, gift buyers and everyday fans across Europe."
+        ]
+      },
+      {
+        "id": "ordering-support",
+        "bullets": [
+          "Browse the online Pokémon collection",
+          "Check product details and availability",
+          "Contact the team via /contact",
+          "Ask about scheduling and limited releases",
+          "Review other regions at /service-areas",
+          "See the Japan page at /service-areas/japan"
+        ],
+        "eyebrow": "Ordering & Support",
+        "heading": "Scheduling and Support for Europe",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Shopping from Europe starts with browsing the online collection and checking product details. If you need help with availability, scheduling or a specific item, the Pikachu team is reachable through the contact page."
+        ]
+      },
+      {
+        "id": "why-pikachu",
+        "bullets": [
+          "Curated Pokémon merchandise in one store",
+          "Plush, figures, cards, apparel and accessories",
+          "Limited-edition collectibles for serious fans",
+          "Clear product details before you choose",
+          "Support for Europe-based customers"
+        ],
+        "eyebrow": "Why Pikachu",
+        "heading": "Why Fans Across Europe Choose Pikachu",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Pikachu keeps the focus on Pokémon merchandise and anime collectibles, from plush toys and figures to trading cards, apparel and accessories. The Europe service area makes it easier to find the right items and ask questions before choosing."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "europe-service-area",
+        "url": "/wlr-placeholder.svg",
+        "alt": "E Commerce Store in Europe for Fans"
+      },
+      {
+        "sectionId": "collection-highlights",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Pokémon Merchandise for Europe"
+      },
+      {
+        "sectionId": "ordering-support",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Scheduling and Support for Europe"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "E Commerce Store in Europe",
+    "firstH2": "Explore E Commerce Store In Europe",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/service-areas/europe",
+        "name": "E Commerce Store in Europe",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover e-commerce store in europe with Pikachu. Featuring verified standards and dedicated client care across Europe. Call our team today.",
+        "serviceType": "e-commerce store in europe"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What Pokémon merchandise does Pikachu offer in Europe?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Pikachu offers Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories and limited-edition collectibles for fans across Europe.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I contact Pikachu about an order in Europe?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use the /contact page to reach the team with product questions, availability checks or scheduling details for Europe.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Does Pikachu serve other regions?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Visit /service-areas for the full list of service areas and /service-areas/japan for the Japan page.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are limited-edition collectibles always available?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Limited-edition collectibles are offered when available, so check the collection regularly and contact the team for current details.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover e-commerce store in europe with Pikachu. Featuring verified standards and dedicated client care across Europe. Call our team today."
+      }
+    ],
+    "metaTitle": "E-Commerce Store in Europe | Pikachu Collectibles",
+    "keywordDensity": 0,
+    "primaryKeyword": "e-commerce store in europe",
+    "metaDescription": "Discover e-commerce store in europe with Pikachu. Featuring verified standards and dedicated client care across Europe. Call our team today.",
+    "focusKeywordInSlug": false
+  },
+  "updatedAt": "2026-12-28T18:40:23.245Z"
+}

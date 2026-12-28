@@ -1,0 +1,279 @@
+{
+  "id": "a0435058-b8de-4af1-a8aa-e43e8c6b0de8",
+  "title": "United States",
+  "slug": "united-states",
+  "primaryKeyword": "e-commerce store in united states",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready To Find Your Next Pokémon Piece?",
+      "buttonLink": "/contact?service=E%20Commerce%20Store%20in%20United%20States",
+      "buttonText": "Shop the Collection",
+      "description": "Browse plush toys, figures, cards, apparel and limited-edition collectibles built for collectors across the United States."
+    },
+    "faqs": [
+      {
+        "answer": "Pikachu offers Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories and limited-edition collectibles through its online catalog.",
+        "question": "What does Pikachu sell in the United States?"
+      },
+      {
+        "answer": "Yes. The store serves Pokémon fans across the United States, and the same catalog is available whether you are on the coast or inland.",
+        "question": "Can shoppers anywhere in the United States order?"
+      },
+      {
+        "answer": "Use the contact page to send your question. Include the item name and any detail you want confirmed, and the team will reply.",
+        "question": "How do I ask about a specific item before ordering?"
+      },
+      {
+        "answer": "The United States is the focus of this page. Shoppers in Canada can visit the Canada service area page, and the full region list is on the service areas page.",
+        "question": "Do you serve shoppers outside the United States?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=E%20Commerce%20Store%20in%20United%20States",
+      "ctaText": "Shop the Collection",
+      "headline": "E Commerce Store in United States",
+      "subheadline": "Pikachu brings plush toys, collectible figures, trading cards and limited-edition finds to Pokémon fans across the United States. Browse a curated collection built for collectors, gifters and everyday fans."
+    },
+    "slots": {
+      "footerNote": "Pikachu serves Pokémon fans across the United States. Canadian shoppers can visit the Canada service area page.",
+      "heroEyebrow": "Service Area: United States",
+      "heroHeadline": "E Commerce Store in United States",
+      "introHeading": "Explore E Commerce Store In United States",
+      "canadaLinkUrl": "/service-areas/canada",
+      "canadaLinkText": "Canada service area",
+      "contactLinkUrl": "/contact",
+      "contactLinkText": "contact page",
+      "heroSubheadline": "Pikachu brings plush toys, collectible figures, trading cards and limited-edition finds to Pokémon fans across the United States.",
+      "primaryCtaLabel": "Shop the Collection",
+      "serviceAreaBadge": "Serving the United States",
+      "secondaryCtaLabel": "Contact Us",
+      "serviceAreasLinkUrl": "/service-areas",
+      "serviceAreasLinkText": "service areas page"
+    },
+    "excerpt": "Pikachu brings plush toys, collectible figures, trading cards and limited-edition finds to Pokémon fans across the United States. Browse a curated collection bu",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse The Catalog",
+          "stepNumber": 1,
+          "description": "Start with plush toys, figures, trading cards, apparel or accessories and scan the category that fits."
+        },
+        {
+          "title": "Compare Item Details",
+          "stepNumber": 2,
+          "description": "Read the listing details to confirm size, style and edition before you decide."
+        },
+        {
+          "title": "Confirm Your Order",
+          "stepNumber": 3,
+          "description": "Share your item choices and delivery details so the team can process your request."
+        },
+        {
+          "title": "Ask Before You Buy",
+          "stepNumber": 4,
+          "description": "Send questions through the contact page and get a clear answer before ordering."
+        }
+      ],
+      "headline": "How To Shop With Pikachu"
+    },
+    "features": [
+      {
+        "title": "Curated Pokémon Catalog",
+        "description": "Plush toys, figures, cards, apparel and accessories gathered in one easy-to-browse store."
+      },
+      {
+        "title": "Limited-Edition Finds",
+        "description": "Small-run collectibles for fans who want pieces that stand out from the standard range."
+      },
+      {
+        "title": "Category-Led Browsing",
+        "description": "Clear sections help you move from plush to figures to cards without guesswork."
+      },
+      {
+        "title": "United States Coverage",
+        "description": "Shoppers across the country can access the same catalog and support."
+      },
+      {
+        "title": "Collector-Focused Details",
+        "description": "Listings explain what each item is so you can choose with confidence."
+      },
+      {
+        "title": "Direct Support",
+        "description": "Reach the team through the contact page whenever an item needs a closer look."
+      }
+    ],
+    "overview": [
+      "This page covers Pikachu's e-commerce store in United States, the place to browse Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories and limited-edition collectibles. It is built for collectors, gift shoppers and anime fans who want a focused, easy-to-scan catalog.",
+      "Shoppers across the United States can explore the full range, compare categories and find the right piece for a collection or a gift. Every listing is presented with clear details so you can choose with confidence before you reach out."
+    ],
+    "sections": [
+      {
+        "id": "catalog",
+        "bullets": [
+          "Pikachu plush toys in a range of sizes and styles",
+          "Collectible figures for display and gifting",
+          "Pokémon trading cards for collectors and players",
+          "Apparel and accessories for everyday wear",
+          "Limited-edition collectibles released in small runs",
+          "See other regions on our service areas page"
+        ],
+        "eyebrow": "Store Overview",
+        "heading": "Explore E Commerce Store In United States",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Pikachu's United States storefront gathers Pokémon merchandise and anime collectibles in one browsable catalog, from plush toys to trading cards and limited-edition pieces."
+        ]
+      },
+      {
+        "id": "categories",
+        "bullets": [
+          "Plush toys: soft picks for fans and gifts",
+          "Figures: display pieces for shelves and desks",
+          "Trading cards: singles and sealed finds",
+          "Apparel: tees, hoodies and everyday accessories",
+          "Limited editions: small-run collectibles worth watching"
+        ],
+        "eyebrow": "What You Can Shop",
+        "heading": "Pokémon Merchandise For Every Collector",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "The catalog is organized by category so you can move from plush to figures to cards without digging. Each band highlights what the item is for and who it suits."
+        ]
+      },
+      {
+        "id": "how-it-works",
+        "bullets": [
+          "Browse categories and compare item details",
+          "Select the pieces that fit your collection",
+          "Confirm your order details and delivery address",
+          "Reach out through the contact page with questions",
+          "Follow updates as your order moves"
+        ],
+        "eyebrow": "How Ordering Works",
+        "heading": "From Browsing To Doorstep",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Ordering is straightforward: browse the catalog, pick your items, and confirm your details. If you have a question about an item before you order, our team is one message away."
+        ]
+      },
+      {
+        "id": "regions",
+        "bullets": [
+          "United States-wide coverage for all listed categories",
+          "One catalog for collectors, gifters and anime fans",
+          "Questions answered through our contact page",
+          "Canadian shoppers: visit our Canada service area",
+          "Full region list on the service areas page"
+        ],
+        "eyebrow": "Service Area",
+        "heading": "Serving Shoppers Across The United States",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Pikachu serves Pokémon fans throughout the United States, with the same catalog and support whether you are on the coast or inland. Shoppers in Canada can find their own regional page."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "catalog",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore E Commerce Store In United States"
+      },
+      {
+        "sectionId": "categories",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Pokémon Merchandise For Every Collector"
+      },
+      {
+        "sectionId": "how-it-works",
+        "url": "/wlr-placeholder.svg",
+        "alt": "From Browsing To Doorstep"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "E Commerce Store in United States",
+    "firstH2": "Explore E Commerce Store In United States",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/service-areas/united-states",
+        "name": "E Commerce Store in United States",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover e-commerce store in united states with Pikachu. Featuring verified standards and dedicated client care in United States. Call us now.",
+        "serviceType": "e-commerce store in united states"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What does Pikachu sell in the United States?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Pikachu offers Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories and limited-edition collectibles through its online catalog.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can shoppers anywhere in the United States order?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. The store serves Pokémon fans across the United States, and the same catalog is available whether you are on the coast or inland.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I ask about a specific item before ordering?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use the contact page to send your question. Include the item name and any detail you want confirmed, and the team will reply.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve shoppers outside the United States?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The United States is the focus of this page. Shoppers in Canada can visit the Canada service area page, and the full region list is on the service areas page.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover e-commerce store in united states with Pikachu. Featuring verified standards and dedicated client care in United States. Call us now."
+      }
+    ],
+    "metaTitle": "E Commerce Store In United States from Pikachu",
+    "keywordDensity": 0.58,
+    "primaryKeyword": "e-commerce store in united states",
+    "metaDescription": "Discover e-commerce store in united states with Pikachu. Featuring verified standards and dedicated client care in United States. Call us now.",
+    "focusKeywordInSlug": false
+  },
+  "updatedAt": "2026-12-28T18:40:06.810Z"
+}

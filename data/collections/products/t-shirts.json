@@ -1,0 +1,249 @@
+{
+  "id": "333d9c58-d79a-4b20-9168-1e908eca604d",
+  "title": "T Shirts",
+  "slug": "t-shirts",
+  "primaryKeyword": "t-shirts",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Wear Your Fandom?",
+      "buttonLink": "/contact?service=T%20Shirts",
+      "buttonText": "Contact Our Team",
+      "description": "Explore t-shirts and the wider Pokémon collection in our shop, or contact our team if you have a question before you order."
+    },
+    "faqs": [
+      {
+        "answer": "Our range focuses on Pokémon and anime-inspired graphic tees, including Pikachu designs. Browse the full selection in our shop to see what is currently available.",
+        "question": "What kinds of t-shirts does Pikachu offer?"
+      },
+      {
+        "answer": "Yes. T-shirts layer easily under hoodies and pair well with accessories from our wider Pokémon collection, so you can build a look that feels like yours.",
+        "question": "Can I wear these tees as part of a layered outfit?"
+      },
+      {
+        "answer": "Our apparel is chosen with Pokémon fans of different ages in mind. If you are unsure which style suits your needs, message our team through the contact page.",
+        "question": "Are there styles for younger Pokémon fans?"
+      },
+      {
+        "answer": "Reach out through our contact page and our team will get back to you with answers about products, orders or anything else you need.",
+        "question": "How do I get help with an order or a product question?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=T%20Shirts",
+      "ctaText": "Contact Our Team",
+      "headline": "T Shirts",
+      "subheadline": "Pokémon and anime-inspired graphic tees made for everyday fan wear. Find a design that matches your favorite characters and your personal style."
+    },
+    "slots": {},
+    "excerpt": "T Shirts from Pikachu bring Pokémon and anime-inspired graphics into everyday casual wear. Chosen for fans, collectors and gift-givers, they pair easily with ho",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Shop",
+          "stepNumber": 1,
+          "description": "Explore the t-shirts range and the wider Pokémon collection in our online shop."
+        },
+        {
+          "title": "Pick Your Design",
+          "stepNumber": 2,
+          "description": "Choose the graphic tee that matches your style, favorite character or gift list."
+        },
+        {
+          "title": "Check Out Online",
+          "stepNumber": 3,
+          "description": "Complete your order through the store and watch your inbox for order updates."
+        },
+        {
+          "title": "Ask Us Anything",
+          "stepNumber": 4,
+          "description": "Questions before or after ordering? Send a message through our contact page."
+        }
+      ],
+      "headline": "How Ordering Works"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Pokémon Graphic Designs",
+        "description": "Pikachu and anime-inspired artwork on casual tees made for everyday fan wear."
+      },
+      {
+        "title": "Fan-Favorite Characters",
+        "description": "Celebrate Pikachu and friends with apparel suited to collectors and casual fans alike."
+      },
+      {
+        "title": "Everyday Casual Wear",
+        "description": "Easy to style with jeans, shorts or layered looks for school, weekends and outings."
+      },
+      {
+        "title": "Gift-Ready Apparel",
+        "description": "A simple pick for birthdays and holidays for Pokémon fans across the United States."
+      },
+      {
+        "title": "Pairs With Hoodies",
+        "description": "Layer your tee with hoodies and accessories from the wider Pikachu collection."
+      },
+      {
+        "title": "Easy Online Ordering",
+        "description": "Browse the shop, choose your tee and check out online from anywhere in the US."
+      }
+    ],
+    "overview": [
+      "T Shirts at Pikachu bring Pokémon fandom into everyday wear. Our apparel range features Pikachu and anime-inspired graphics chosen for fans, collectors and gift-givers across the United States.",
+      "Whether you are dressing up a casual outfit or adding to a growing collection, these tees are an easy way to show your love for the series. Browse the full range in our shop."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Pikachu and Pokémon character graphics",
+          "Anime-inspired artwork for casual wear",
+          "Styles suited to adults, teens and younger fans",
+          "Easy to pair with jeans, shorts or layers",
+          "A fun pick for gifts and collector wardrobes"
+        ],
+        "eyebrow": "Explore the Range",
+        "heading": "Explore T Shirts",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Our t-shirts are built around the characters fans know and love. From Pikachu to wider anime-inspired artwork, each design is chosen for fans who want their fandom to feel like part of their everyday wardrobe."
+        ]
+      },
+      {
+        "id": "style",
+        "bullets": [
+          "Casual looks for school, weekends and outings",
+          "Layer under a hoodie when the weather cools",
+          "Wear solo with jeans or shorts",
+          "Simple styling for everyday fan outfits",
+          "A fun choice for conventions and fan meetups"
+        ],
+        "eyebrow": "Style and Wear",
+        "heading": "Everyday Pokémon Style",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "A graphic tee is the simplest way to bring Pokémon into your day. Wear it to school, on weekends or while out with friends, and let the design do the talking without overthinking the outfit."
+        ]
+      },
+      {
+        "id": "pairing",
+        "bullets": [
+          "Layer with hoodies from our collection (/products/hoodies)",
+          "Add Pokémon accessories to complete the outfit",
+          "Mix with plush toys and figures for display",
+          "Build a fan wardrobe across the full collection",
+          "Browse everything in our online shop (/shop)"
+        ],
+        "eyebrow": "Complete the Look",
+        "heading": "Pair With Hoodies and Accessories",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "T-shirts work best as part of a bigger look. Layer them under hoodies from our collection, then finish with accessories and collectibles to build an outfit that feels entirely your own."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Curated Pokémon merchandise in one online store",
+          "Apparel, plush, figures, cards and accessories",
+          "Limited-edition collectibles for dedicated fans",
+          "Support by message through our contact page (/contact)",
+          "Serving Pokémon fans across the United States"
+        ],
+        "eyebrow": "Why Pikachu",
+        "heading": "Why Shop With Pikachu",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Pikachu is an online store built for Pokémon fans, collectors and gift-givers. We focus on merchandise that feels fun to wear and display, with support available through our contact page whenever you need a hand."
+        ]
+      }
+    ],
+    "description": "T Shirts from Pikachu bring Pokémon and anime-inspired graphics into everyday casual wear. Chosen for fans, collectors and gift-givers, they pair easily with hoodies and accessories from the wider collection. Browse the range in our online shop.",
+    "ownerProduct": null,
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "T Shirts",
+    "firstH2": "Explore T Shirts",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/products/t-shirts",
+        "name": "T Shirts",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover t-shirts with Pikachu. Featuring verified standards and dedicated client care in United States. Connect with our team online today.",
+        "serviceType": "t-shirts"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What kinds of t-shirts does Pikachu offer?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our range focuses on Pokémon and anime-inspired graphic tees, including Pikachu designs. Browse the full selection in our shop to see what is currently available.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I wear these tees as part of a layered outfit?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. T-shirts layer easily under hoodies and pair well with accessories from our wider Pokémon collection, so you can build a look that feels like yours.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are there styles for younger Pokémon fans?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our apparel is chosen with Pokémon fans of different ages in mind. If you are unsure which style suits your needs, message our team through the contact page.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I get help with an order or a product question?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Reach out through our contact page and our team will get back to you with answers about products, orders or anything else you need.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover t-shirts with Pikachu. Featuring verified standards and dedicated client care in United States. Connect with our team online today."
+      }
+    ],
+    "metaTitle": "T Shirts: What We Do and How It Works | Pikachu",
+    "keywordDensity": 0.75,
+    "primaryKeyword": "t-shirts",
+    "metaDescription": "Discover t-shirts with Pikachu. Featuring verified standards and dedicated client care in United States. Connect with our team online today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T18:40:50.526Z"
+}

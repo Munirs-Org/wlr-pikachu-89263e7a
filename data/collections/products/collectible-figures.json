@@ -1,0 +1,134 @@
+{
+  "id": "7bc3ee61-6cf2-4722-a980-5eb2ec149a7f",
+  "title": "Collectible Figures",
+  "slug": "collectible-figures",
+  "primaryKeyword": "collectible figures",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Schedule Collectible Figures?",
+      "buttonLink": "/contact?service=Collectible%20Figures",
+      "buttonText": "Contact Us",
+      "description": "Request a tailored estimate from Pikachu or reach out directly with your questions."
+    },
+    "faqs": [
+      {
+        "answer": "Use our contact page to share what you are looking for regarding collectible figures and our team will follow up promptly.",
+        "question": "How can I request more information about collectible figures?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Collectible%20Figures",
+      "ctaText": "Add to Cart",
+      "headline": "Collectible Figures",
+      "subheadline": "Collectible Figures from Pikachu."
+    },
+    "slots": {},
+    "excerpt": "Collectible Figures from Pikachu.",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Collectible Figures Scope & Craft",
+        "description": "Tailored collectible figures delivered by Pikachu for United States."
+      },
+      {
+        "title": "Clear Standards & Expectations",
+        "description": "Transparent scope review, careful preparation, and verified quality checks on every collectible figures engagement."
+      },
+      {
+        "title": "Direct Scheduling & Support",
+        "description": "Reach out to confirm availability, timing, and answers specific to collectible figures."
+      }
+    ],
+    "overview": [
+      "Collectible Figures from Pikachu."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "eyebrow": "Product Context",
+        "heading": "Collectible figures what to expect",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Collectible Figures from Pikachu."
+        ]
+      },
+      {
+        "id": "key-dimensions",
+        "bullets": [
+          "Collectible Figures Baseline: Structured discovery and verification anchored to Pikachu standards.",
+          "Execution Discipline: Clear milestones and transparent review gates from kickoff through handoff.",
+          "Measurable Impact: Concrete metrics and ongoing visibility after launch."
+        ],
+        "eyebrow": "Key Scope",
+        "heading": "Collectible Figures Breakdown & Deliverables",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every collectible figures engagement with Pikachu aligns technical execution, measurable controls, and clear documentation around your goals."
+        ]
+      }
+    ],
+    "description": "Collectible Figures from Pikachu.",
+    "ownerProduct": null,
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Collectible Figures",
+    "firstH2": "Collectible figures what to expect",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/products/collectible-figures",
+        "name": "Collectible Figures",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Collectible figures: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast sup",
+        "serviceType": "collectible figures"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How can I request more information about collectible figures?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use our contact page to share what you are looking for regarding collectible figures and our team will follow up promptly.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Collectible figures: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast sup"
+      }
+    ],
+    "metaTitle": "Collectible Figures | What We Offer | Pikachu",
+    "keywordDensity": 16.83,
+    "primaryKeyword": "collectible figures",
+    "metaDescription": "Collectible figures: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast sup",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T18:40:23.729Z"
+}

@@ -1,0 +1,134 @@
+{
+  "id": "c1d6bbbd-0772-4989-9a40-f4fb8809eb68",
+  "title": "Pokémon Trading Cards",
+  "slug": "pokemon-trading-cards",
+  "primaryKeyword": "pokémon trading cards",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Schedule Pokémon Trading Cards?",
+      "buttonLink": "/contact?service=Pok%C3%A9mon%20Trading%20Cards",
+      "buttonText": "Contact Us",
+      "description": "Request a tailored estimate from Pikachu or reach out directly with your questions."
+    },
+    "faqs": [
+      {
+        "answer": "Use our contact page to share what you are looking for regarding pokémon trading cards and our team will follow up promptly.",
+        "question": "How can I request more information about pokémon trading cards?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Pok%C3%A9mon%20Trading%20Cards",
+      "ctaText": "Add to Cart",
+      "headline": "Pokémon Trading Cards",
+      "subheadline": "Pokémon Trading Cards from Pikachu."
+    },
+    "slots": {},
+    "excerpt": "Pokémon Trading Cards from Pikachu.",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Pokémon Trading Cards Scope & Craft",
+        "description": "Tailored pokémon trading cards delivered by Pikachu for United States."
+      },
+      {
+        "title": "Clear Standards & Expectations",
+        "description": "Transparent scope review, careful preparation, and verified quality checks on every pokémon trading cards engagement."
+      },
+      {
+        "title": "Direct Scheduling & Support",
+        "description": "Reach out to confirm availability, timing, and answers specific to pokémon trading cards."
+      }
+    ],
+    "overview": [
+      "Pokémon Trading Cards from Pikachu."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "eyebrow": "Product Context",
+        "heading": "Pokémon trading cards at a glance",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Pokémon Trading Cards from Pikachu."
+        ]
+      },
+      {
+        "id": "key-dimensions",
+        "bullets": [
+          "Pokémon Trading Cards Baseline: Structured discovery and verification anchored to Pikachu standards.",
+          "Execution Discipline: Clear milestones and transparent review gates from kickoff through handoff.",
+          "Measurable Impact: Concrete metrics and ongoing visibility after launch."
+        ],
+        "eyebrow": "Key Scope",
+        "heading": "Pokémon Trading Cards Breakdown & Deliverables",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every pokémon trading cards engagement with Pikachu aligns technical execution, measurable controls, and clear documentation around your goals."
+        ]
+      }
+    ],
+    "description": "Pokémon Trading Cards from Pikachu.",
+    "ownerProduct": null,
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Pokémon Trading Cards",
+    "firstH2": "Pokémon trading cards at a glance",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/products/pokemon-trading-cards",
+        "name": "Pokémon Trading Cards",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Pokémon trading cards: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+        "serviceType": "pokémon trading cards"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How can I request more information about pokémon trading cards?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use our contact page to share what you are looking for regarding pokémon trading cards and our team will follow up promptly.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Pokémon trading cards: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today."
+      }
+    ],
+    "metaTitle": "Pokémon Trading Cards: What to Know | Pikachu",
+    "keywordDensity": 23.29,
+    "primaryKeyword": "pokémon trading cards",
+    "metaDescription": "Pokémon trading cards: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T18:40:23.727Z"
+}

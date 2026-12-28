@@ -1,0 +1,134 @@
+{
+  "id": "a115d38f-1a0f-452f-8327-4097a7dfb9d7",
+  "title": "Limited Edition Collectibles",
+  "slug": "limited-edition-collectibles",
+  "primaryKeyword": "limited-edition collectibles",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Schedule Limited-edition Collectibles?",
+      "buttonLink": "/contact?service=Limited%20Edition%20Collectibles",
+      "buttonText": "Contact Us",
+      "description": "Request a tailored estimate from Pikachu or reach out directly with your questions."
+    },
+    "faqs": [
+      {
+        "answer": "Use our contact page to share what you are looking for regarding limited-edition collectibles and our team will follow up promptly.",
+        "question": "How can I request more information about limited-edition collectibles?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Limited%20Edition%20Collectibles",
+      "ctaText": "Add to Cart",
+      "headline": "Limited Edition Collectibles",
+      "subheadline": "Limited-edition Collectibles from Pikachu."
+    },
+    "slots": {},
+    "excerpt": "Limited-edition Collectibles from Pikachu.",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Limited-edition Collectibles Scope & Craft",
+        "description": "Tailored limited-edition collectibles delivered by Pikachu for United States."
+      },
+      {
+        "title": "Clear Standards & Expectations",
+        "description": "Transparent scope review, careful preparation, and verified quality checks on every limited-edition collectibles engagement."
+      },
+      {
+        "title": "Direct Scheduling & Support",
+        "description": "Reach out to confirm availability, timing, and answers specific to limited-edition collectibles."
+      }
+    ],
+    "overview": [
+      "Limited-edition Collectibles from Pikachu."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "eyebrow": "Product Context",
+        "heading": "Limited-edition collectibles in practice",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Limited-edition Collectibles from Pikachu."
+        ]
+      },
+      {
+        "id": "key-dimensions",
+        "bullets": [
+          "Limited-edition Collectibles Baseline: Structured discovery and verification anchored to Pikachu standards.",
+          "Execution Discipline: Clear milestones and transparent review gates from kickoff through handoff.",
+          "Measurable Impact: Concrete metrics and ongoing visibility after launch."
+        ],
+        "eyebrow": "Key Scope",
+        "heading": "Limited-edition Collectibles Breakdown & Deliverables",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every limited-edition collectibles engagement with Pikachu aligns technical execution, measurable controls, and clear documentation around your goals."
+        ]
+      }
+    ],
+    "description": "Limited-edition Collectibles from Pikachu.",
+    "ownerProduct": null,
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Limited Edition Collectibles",
+    "firstH2": "Limited-edition collectibles in practice",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/products/limited-edition-collectibles",
+        "name": "Limited Edition Collectibles",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Limited-edition collectibles: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+        "serviceType": "limited-edition collectibles"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How can I request more information about limited-edition collectibles?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use our contact page to share what you are looking for regarding limited-edition collectibles and our team will follow up promptly.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Limited-edition collectibles: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today."
+      }
+    ],
+    "metaTitle": "Limited-edition Collectibles: What We Do | Pikachu",
+    "keywordDensity": 15.84,
+    "primaryKeyword": "limited-edition collectibles",
+    "metaDescription": "Limited-edition collectibles: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-28T18:42:32.544Z"
+}

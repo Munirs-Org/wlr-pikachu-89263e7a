@@ -1,0 +1,265 @@
+{
+  "id": "f7215c97-ee29-43e4-acac-9d91816c82d5",
+  "title": "Australia",
+  "slug": "australia",
+  "primaryKeyword": "e-commerce store in australia",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Shop Pokémon Merchandise In Australia",
+      "buttonLink": "/contact?service=E%20Commerce%20Store%20in%20Australia",
+      "buttonText": "Shop the Collection",
+      "description": "Explore Pikachu's e-commerce store for plush toys, figures, trading cards, apparel, and limited-edition collectibles. Contact us for help with your order."
+    },
+    "faqs": [
+      {
+        "answer": "Yes, Pikachu serves Pokémon fans across Australia through its e-commerce store. Browse plush toys, figures, trading cards, apparel, and accessories online.",
+        "question": "Do you serve customers in Australia?"
+      },
+      {
+        "answer": "You can find Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories, and limited-edition collectibles.",
+        "question": "What Pokémon merchandise can I find?"
+      },
+      {
+        "answer": "Use the contact page to reach our team for product questions, order support, or help with your Pokémon merchandise.",
+        "question": "How do I contact Pikachu for help?"
+      },
+      {
+        "answer": "Limited-edition collectibles are part of the Pikachu range. Availability varies, so browse the collection to see current items.",
+        "question": "Are limited-edition collectibles available?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=E%20Commerce%20Store%20in%20Australia",
+      "ctaText": "Shop the Collection",
+      "headline": "E Commerce Store in Australia",
+      "subheadline": "Pikachu brings Pokémon merchandise, anime collectibles, and lifestyle products to fans across Australia. Explore plush toys, figures, trading cards, apparel, and limited editions."
+    },
+    "slots": {
+      "internalLinks": "/service-areas, /contact, /service-areas/united-states"
+    },
+    "excerpt": "Pikachu brings Pokémon merchandise, anime collectibles, and lifestyle products to fans across Australia. Explore plush toys, figures, trading cards, apparel, an",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse The Collection",
+          "stepNumber": 1,
+          "description": "Explore plush toys, figures, trading cards, apparel, and accessories online."
+        },
+        {
+          "title": "Select Your Items",
+          "stepNumber": 2,
+          "description": "Choose the Pokémon merchandise that fits your collection or gift needs."
+        },
+        {
+          "title": "Complete Your Order",
+          "stepNumber": 3,
+          "description": "Follow clear steps to place your order for delivery to Australia."
+        },
+        {
+          "title": "Receive Order Updates",
+          "stepNumber": 4,
+          "description": "Get updates on your order status and delivery progress."
+        }
+      ],
+      "headline": "How To Shop With Pikachu"
+    },
+    "features": [
+      {
+        "title": "Plush Toys",
+        "description": "Soft Pikachu plush toys for fans and collectors of all ages."
+      },
+      {
+        "title": "Collectible Figures",
+        "description": "Detailed Pokémon figures for display and collection."
+      },
+      {
+        "title": "Trading Cards",
+        "description": "Pokémon trading cards to expand your collection."
+      },
+      {
+        "title": "Apparel & Accessories",
+        "description": "Wearable Pokémon merchandise and lifestyle accessories."
+      },
+      {
+        "title": "Limited Editions",
+        "description": "Limited-edition collectibles for dedicated Pokémon fans."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Support for Australian customers with product and order questions."
+      }
+    ],
+    "overview": [
+      "This service area page is for Pokémon fans in Australia who want to shop Pikachu's e-commerce store. Find plush toys, collectible figures, trading cards, apparel, accessories, and limited-edition collectibles.",
+      "Browse the collection and enjoy dedicated client care. Whether you are a collector or a gift buyer, Pikachu makes it easy to find anime merchandise and lifestyle products."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Shop Pikachu plush toys and anime collectibles",
+          "Find Pokémon trading cards and collectible figures",
+          "Browse apparel, accessories, and lifestyle products",
+          "Access limited-edition collectibles for fans",
+          "Dedicated client care for Australian customers"
+        ],
+        "eyebrow": "Australia Service Area",
+        "heading": "Explore E Commerce Store In Australia",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Pikachu serves Pokémon fans across Australia with a curated e-commerce store. Discover plush toys, collectible figures, trading cards, apparel, and accessories in one place."
+        ]
+      },
+      {
+        "id": "offerings",
+        "bullets": [
+          "Pikachu plush toys in various sizes",
+          "Collectible figures and display pieces",
+          "Pokémon trading cards for collectors",
+          "Apparel and accessories for daily wear",
+          "Limited-edition collectibles and lifestyle products"
+        ],
+        "eyebrow": "What We Offer",
+        "heading": "Pokémon Merchandise For Australian Fans",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "From plush toys to limited-edition collectibles, Pikachu stocks a wide range of Pokémon merchandise. Every item is selected for anime fans and collectors across Australia."
+        ]
+      },
+      {
+        "id": "scheduling",
+        "bullets": [
+          "Browse the online collection at your pace",
+          "Select plush toys, figures, cards, or apparel",
+          "Complete your order with clear steps",
+          "Receive updates on your order status",
+          "Contact our team for product questions"
+        ],
+        "eyebrow": "Scheduling & Support",
+        "heading": "How Ordering Works In Australia",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Ordering from Pikachu is straightforward. Browse the collection, select your items, and complete your order. Our team provides dedicated client care for Australian customers."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Curated selection of Pokémon merchandise",
+          "Products for collectors and casual fans",
+          "Dedicated client care for Australian shoppers",
+          "Clear ordering process and order updates",
+          "Limited-edition items available from time to time"
+        ],
+        "eyebrow": "Why Shop With Pikachu",
+        "heading": "A Trusted Pokémon Store For Australia",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Pikachu focuses on Pokémon merchandise and anime collectibles. Australian fans can shop a range of lifestyle products with dedicated client care and a simple ordering process."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "explore",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore E Commerce Store In Australia"
+      },
+      {
+        "sectionId": "offerings",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Pokémon Merchandise For Australian Fans"
+      },
+      {
+        "sectionId": "scheduling",
+        "url": "/wlr-placeholder.svg",
+        "alt": "How Ordering Works In Australia"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "E Commerce Store in Australia",
+    "firstH2": "Explore E Commerce Store In Australia",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/service-areas/australia",
+        "name": "E Commerce Store in Australia",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover e-commerce store in australia with Pikachu. Featuring verified standards and dedicated client care in United States. Contact us now.",
+        "serviceType": "e-commerce store in australia"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you serve customers in Australia?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes, Pikachu serves Pokémon fans across Australia through its e-commerce store. Browse plush toys, figures, trading cards, apparel, and accessories online.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What Pokémon merchandise can I find?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "You can find Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories, and limited-edition collectibles.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I contact Pikachu for help?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use the contact page to reach our team for product questions, order support, or help with your Pokémon merchandise.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are limited-edition collectibles available?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Limited-edition collectibles are part of the Pikachu range. Availability varies, so browse the collection to see current items.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover e-commerce store in australia with Pikachu. Featuring verified standards and dedicated client care in United States. Contact us now."
+      }
+    ],
+    "metaTitle": "E Commerce Store In Australia | Pikachu, United States",
+    "keywordDensity": 0,
+    "primaryKeyword": "e-commerce store in australia",
+    "metaDescription": "Discover e-commerce store in australia with Pikachu. Featuring verified standards and dedicated client care in United States. Contact us now.",
+    "focusKeywordInSlug": false
+  },
+  "updatedAt": "2026-12-28T18:40:53.800Z"
+}

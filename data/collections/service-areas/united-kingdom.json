@@ -1,0 +1,270 @@
+{
+  "id": "a2ade04a-6f91-4df0-9565-78cb925a884d",
+  "title": "United Kingdom",
+  "slug": "united-kingdom",
+  "primaryKeyword": "e-commerce store in united kingdom",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Shop Pokémon Merchandise?",
+      "buttonLink": "/contact?service=E%20Commerce%20Store%20in%20United%20Kingdom",
+      "buttonText": "Shop the Collection",
+      "description": "Browse Pikachu plush toys, collectible figures, trading cards, apparel and limited-edition collectibles from the United Kingdom service area."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. This service area page is dedicated to United Kingdom shoppers looking for Pikachu plush toys, collectible figures, trading cards, apparel, accessories and limited-edition collectibles.",
+        "question": "Do you serve customers across the United Kingdom?"
+      },
+      {
+        "answer": "The store focuses on Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories and limited-edition collectibles for fans and collectors.",
+        "question": "What Pokémon merchandise can I browse?"
+      },
+      {
+        "answer": "Use the contact page to reach Pikachu with product, ordering or service area questions. The team can help you choose items and understand the ordering steps.",
+        "question": "How do I ask a question before ordering?"
+      },
+      {
+        "answer": "Yes. Visit the service areas page to see all locations, including the Europe service area page for related regional information.",
+        "question": "Can I explore other service areas?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=E%20Commerce%20Store%20in%20United%20Kingdom",
+      "ctaText": "Shop the Collection",
+      "headline": "E Commerce Store in United Kingdom",
+      "subheadline": "Pikachu brings Pokémon plush toys, collectible figures, trading cards, apparel and limited-edition collectibles to fans across the United Kingdom."
+    },
+    "slots": {
+      "europeLinkUrl": "/service-areas/europe",
+      "contactLinkUrl": "/contact",
+      "europeLinkText": "View Europe service area",
+      "contactLinkText": "Contact Pikachu",
+      "serviceAreasLinkUrl": "/service-areas",
+      "serviceAreasLinkText": "Explore all service areas"
+    },
+    "excerpt": "Pikachu brings Pokémon plush toys, collectible figures, trading cards, apparel and limited-edition collectibles to fans across the United Kingdom.",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Collection",
+          "stepNumber": 1,
+          "description": "Explore Pikachu plush toys, figures, trading cards, apparel and limited-edition collectibles online."
+        },
+        {
+          "title": "Review Product Details",
+          "stepNumber": 2,
+          "description": "Check item descriptions and categories to choose the right Pokémon merchandise for your collection or gift."
+        },
+        {
+          "title": "Place Your Order",
+          "stepNumber": 3,
+          "description": "Follow the online ordering steps for your selected items and confirm your details."
+        },
+        {
+          "title": "Get Support",
+          "stepNumber": 4,
+          "description": "Contact Pikachu with product or ordering questions before or after you shop."
+        }
+      ],
+      "headline": "How to Shop with Pikachu"
+    },
+    "features": [
+      {
+        "title": "Curated Pokémon Range",
+        "description": "Shop plush toys, figures, trading cards, apparel and accessories in one focused online store."
+      },
+      {
+        "title": "Pikachu Plush Toys",
+        "description": "Soft Pikachu plush toys make easy gifts for fans and collectors of all ages."
+      },
+      {
+        "title": "Collectible Figures",
+        "description": "Display-ready figures and limited-edition collectibles for Pokémon fans building a collection."
+      },
+      {
+        "title": "Trading Cards",
+        "description": "Find Pokémon trading cards alongside accessories for collectors and casual players."
+      },
+      {
+        "title": "Apparel and Accessories",
+        "description": "Wearable Pokémon lifestyle products and accessories for everyday fan expression."
+      },
+      {
+        "title": "United Kingdom Service Area",
+        "description": "Dedicated United Kingdom page with local FAQs, ordering details and support for shoppers."
+      }
+    ],
+    "overview": [
+      "This page is for Pokémon fans and collectors in the United Kingdom who want a trusted e-commerce store for plush toys, figures, trading cards, apparel and accessories. Browse curated Pikachu merchandise and limited-edition collectibles with clear product details and dedicated client care.",
+      "Whether you are shopping for a gift or growing a collection, Pikachu makes it easy to explore Pokémon lifestyle products online. Use this United Kingdom service area page to find available offerings, ordering details and local answers before you shop."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Pikachu plush toys and soft collectibles",
+          "Collectible figures and display pieces",
+          "Pokémon trading cards and accessories",
+          "Apparel and lifestyle products",
+          "Limited-edition collectibles"
+        ],
+        "eyebrow": "United Kingdom Store",
+        "heading": "Explore E-Commerce Store in United Kingdom",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Pikachu serves Pokémon fans across the United Kingdom with an online store focused on plush toys, collectible figures, trading cards, apparel and accessories. Explore curated merchandise and limited-edition collectibles built for display, gifting and everyday fandom."
+        ]
+      },
+      {
+        "id": "shop-range",
+        "bullets": [
+          "Pikachu plush toys for gifts",
+          "Collectible figures for display",
+          "Trading cards for collectors",
+          "Apparel and accessories for daily wear",
+          "Limited-edition collectibles for fans"
+        ],
+        "eyebrow": "Shop the Range",
+        "heading": "Pokémon Merchandise for UK Fans",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "From cuddly Pikachu plush toys to detailed figures and trading cards, the store brings together Pokémon merchandise for collectors and casual fans. Each category is organised for easy browsing so you can find gifts, display pieces and everyday accessories."
+        ]
+      },
+      {
+        "id": "ordering",
+        "bullets": [
+          "Browse product details before ordering",
+          "Follow clear ordering steps online",
+          "Contact the team with product questions",
+          "Check service area updates for Europe",
+          "Use the contact page for support"
+        ],
+        "eyebrow": "How It Works",
+        "heading": "Ordering and Scheduling Details",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Shopping with Pikachu is designed to be straightforward for United Kingdom customers. Review product details, choose your items and follow the ordering steps for your selected merchandise. For questions before you order, contact the team for guidance."
+        ]
+      },
+      {
+        "id": "why-pikachu",
+        "bullets": [
+          "Curated Pokémon merchandise range",
+          "Plush toys, figures and trading cards",
+          "Apparel and lifestyle accessories",
+          "Limited-edition collectibles",
+          "Dedicated client care for shoppers"
+        ],
+        "eyebrow": "Fan-Focused Store",
+        "heading": "Why Fans Choose Pikachu",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Pikachu focuses on Pokémon merchandise and anime collectibles, so the range stays relevant for fans and collectors. The store combines plush toys, figures, cards, apparel and limited-edition items in one place for convenient browsing across the United Kingdom."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "Japan",
+      "Australia"
+    ],
+    "sectionImages": [
+      {
+        "sectionId": "explore",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Explore E-Commerce Store in United Kingdom"
+      },
+      {
+        "sectionId": "shop-range",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Pokémon Merchandise for UK Fans"
+      },
+      {
+        "sectionId": "ordering",
+        "url": "/wlr-placeholder.svg",
+        "alt": "Ordering and Scheduling Details"
+      }
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "E Commerce Store in United Kingdom",
+    "firstH2": "Explore E-Commerce Store in United Kingdom",
+    "schemas": [
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app/service-areas/united-kingdom",
+        "name": "E Commerce Store in United Kingdom",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Pikachu",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover e-commerce store in united kingdom with Pikachu. Browse online plush toys, figures, trading cards, apparel and collectibles for UK fans.",
+        "serviceType": "e-commerce store in united kingdom"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you serve customers across the United Kingdom?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. This service area page is dedicated to United Kingdom shoppers looking for Pikachu plush toys, collectible figures, trading cards, apparel, accessories and limited-edition collectibles.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What Pokémon merchandise can I browse?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The store focuses on Pikachu plush toys, collectible figures, Pokémon trading cards, apparel, accessories and limited-edition collectibles for fans and collectors.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I ask a question before ordering?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use the contact page to reach Pikachu with product, ordering or service area questions. The team can help you choose items and understand the ordering steps.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I explore other service areas?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Visit the service areas page to see all locations, including the Europe service area page for related regional information.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-pikachu-89263e7a.vercel.app",
+        "name": "Pikachu",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover e-commerce store in united kingdom with Pikachu. Browse online plush toys, figures, trading cards, apparel and collectibles for UK fans."
+      }
+    ],
+    "metaTitle": "E Commerce Store In United Kingdom by Pikachu",
+    "keywordDensity": 1.31,
+    "primaryKeyword": "e-commerce store in united kingdom",
+    "metaDescription": "Discover e-commerce store in united kingdom with Pikachu. Browse online plush toys, figures, trading cards, apparel and collectibles for UK fans.",
+    "focusKeywordInSlug": false
+  },
+  "updatedAt": "2026-12-28T18:40:13.259Z"
+}
