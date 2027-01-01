@@ -14,9 +14,9 @@ export default function HomeHero() {
               Pikachu storefront
             </p>
             <h1 className="mt-4 font-display text-[clamp(2.5rem,5.5vw,4.5rem)] leading-[0.95] font-bold tracking-[-0.03em] text-balance text-[#22201c]">
-              E Commerce{" "}
+              Pikachu Plush Toys, Trading Cards &amp;{" "}
               <span className="underline decoration-[#866a00] decoration-[6px] underline-offset-[8px]">
-                Store
+                Collectible Figures
               </span>
             </h1>
             <p className="mt-5 text-base leading-[1.6] text-[#22201c] max-w-[520px]">
